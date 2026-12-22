@@ -1,0 +1,21 @@
+# VAHO · Catálogo web
+
+Catálogo de decants y botellas de VAHO, publicado con GitHub Pages.
+
+## Cómo se actualiza
+
+1. Los datos salen de la planilla **VAHO - Precios** (pestaña *Catálogo*, publicada como CSV).
+2. Cada 30 minutos, el workflow `Actualizar catálogo` (`.github/workflows/actualizar.yml`):
+   - lee la planilla (`scripts/build.py`),
+   - descarga y normaliza las fotos nuevas de los decants (columna *Foto (link)*): 375×500, fondo transparente, misma altura,
+   - regenera `data/catalogo.json` y `catalogo.pdf` si algo cambió,
+   - guarda los cambios, y GitHub Pages publica la nueva versión.
+3. También se puede correr a mano desde la pestaña **Actions → Actualizar catálogo → Run workflow**.
+
+## Archivos
+
+- `index.html`, `assets/`: la página.
+- `config.json`: link de la planilla publicada, WhatsApp e Instagram.
+- `data/catalogo.json`: datos generados (no editar a mano).
+- `fotos/`: fotos normalizadas de los decants. `fotos/origen.json` guarda de qué link salió cada una.
+- `catalogo.pdf`: versión PDF, generada desde la misma página.

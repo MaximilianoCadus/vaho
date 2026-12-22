@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VAHO | Decants y perfumes en Rosario</title>
+  <meta name="description" content="Decants de 5 y 10 ml y perfumes originales por encargue. Árabes, de diseñador y nicho. Rosario, Argentina.">
+  <meta property="og:title" content="VAHO | Tu firma invisible">
+  <meta property="og:description" content="Decants y perfumes originales en Rosario.">
+  <meta name="theme-color" content="#F2F0EB">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Julius+Sans+One&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="barra">
+    <a class="marca" href="#inicio">VAHO</a>
+    <nav>
+      <a href="#decants">Decants</a>
+      <a href="#botellas">Botellas</a>
+      <a href="#comprar">Cómo comprar</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio" class="portada">
+      <h1>VAHO</h1>
+      <p class="lema">Tu firma invisible.</p>
+      <p class="bajada">Decants y perfumes originales. Rosario, Argentina.</p>
+      <a class="boton" href="#decants">Ver decants</a>
+    </section>
+
+    <section class="explica">
+      <h2>¿Qué es un decant?</h2>
+      <p>Es una fracción del perfume original, extraída directamente de la botella a un atomizador de vidrio portátil. Sin mezclas, sin alteraciones: la fragancia genuina, en el formato que necesitás.</p>
+      <div class="formatos">
+        <div><strong>5 ml</strong><span>~80 atomizaciones</span><small>Ideal para probar o llevar de viaje</small></div>
+        <div><strong>10 ml</strong><span>~160 atomizaciones</span><small>Ideal para sumar un aroma a la colección</small></div>
+      </div>
+    </section>
+
+    <section id="decants" class="bloque">
+      <div class="titulo">
+        <h2>Decants</h2>
+        <p>Stock inmediato</p>
+      </div>
+      <div class="filtros" role="group" aria-label="Filtrar decants">
+        <div class="chips" data-filtro="genero">
+          <button class="activo" data-valor="">Todos</button>
+          <button data-valor="Masculino">Masculino</button>
+          <button data-valor="Femenino">Femenino</button>
+          <button data-valor="Unisex">Unisex</button>
+        </div>
+        <div class="chips" data-filtro="perfil">
+          <button class="activo" data-valor="">Todos los perfiles</button>
+          <button data-valor="fresco">Fresco</button>
+          <button data-valor="dulce">Dulce</button>
+          <button data-valor="amaderado">Amaderado</button>
+          <button data-valor="frutal">Frutal</button>
+        </div>
+      </div>
+      <div id="grilla-decants" class="grilla" aria-live="polite"></div>
+      <aside class="set">
+        <h3>Armá tu set</h3>
+        <p>Por el valor de una botella cerrada podés tener cuatro o cinco aromas distintos. Por ejemplo: uno cítrico para el día, uno dulce para la noche y uno versátil para todo uso.</p>
+      </aside>
+    </section>
+
+    <section id="botellas" class="bloque">
+      <div class="titulo">
+        <h2>Botellas</h2>
+        <p>Por encargue</p>
+      </div>
+      <div class="filtros-botellas">
+        <input id="buscar" type="search" placeholder="Buscar perfume o marca" aria-label="Buscar perfume o marca">
+        <select id="f-genero" aria-label="Género">
+          <option value="">Todos los géneros</option>
+          <option>Masculino</option><option>Femenino</option><option>Unisex</option>
+        </select>
+        <select id="f-segmento" aria-label="Segmento">
+          <option value="">Todos los segmentos</option>
+          <option>Árabe</option><option>Diseñador</option><option>Nicho</option>
+        </select>
+      </div>
+      <p id="sin-resultados" class="vacio" hidden>No encontramos ese perfume. Escribinos y lo buscamos con nuestros importadores.</p>
+      <div id="lista-botellas" class="lista"></div>
+    </section>
+
+    <section id="comprar" class="bloque comprar">
+      <div class="titulo"><h2>Cómo comprar</h2></div>
+      <ol class="pasos">
+        <li><span>01</span>Elegí tus decants o el perfume que buscás. Si no está en la lista, consultanos: tenemos acceso a un amplio stock de importadores.</li>
+        <li><span>02</span>Escribinos por WhatsApp o mensaje directo. Para botellas por encargue se abona una seña del 50%, que congela el precio.</li>
+        <li><span>03</span>Las botellas llegan en 2 a 3 días hábiles. Cuando ingresan, abonás el saldo y despachamos tu pedido.</li>
+      </ol>
+      <p class="aviso">Los precios de las botellas pueden variar según la cotización del dólar.</p>
+      <a id="wa-general" class="boton" href="#" target="_blank" rel="noopener">Escribinos por WhatsApp</a>
+    </section>
+  </main>
+
+  <footer>
+    <span class="marca">VAHO</span>
+    <p>Rosario, Argentina · <a id="ig" href="https://instagram.com/vaho.ar" target="_blank" rel="noopener">@vaho.ar</a></p>
+    <p class="actualizado">Precios actualizados al <span id="fecha"></span></p>
+  </footer>
+
+  <script src="assets/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,158 @@
+:root {
+  --cafe: #3E3C38;
+  --hueso: #F2F0EB;
+  --hueso-2: #E9E6DF;
+  --terracota: #BC8F78;
+  --gris: #9E9B95;
+  --titulos: "Julius Sans One", sans-serif;
+  --texto: "Lato", sans-serif;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 64px; }
+body {
+  background: var(--hueso);
+  color: var(--cafe);
+  font: 300 16px/1.6 var(--texto);
+  -webkit-font-smoothing: antialiased;
+}
+a { color: inherit; }
+img { display: block; max-width: 100%; }
+
+h1, h2, h3, .marca, .boton, .chips button, .titulo p {
+  font-family: var(--titulos);
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: .32em;
+}
+
+/* Barra */
+.barra {
+  position: sticky; top: 0; z-index: 10;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 14px 6vw;
+  background: rgba(242, 240, 235, .92);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid rgba(158, 155, 149, .3);
+}
+.barra .marca { font-size: 1.15rem; text-decoration: none; }
+.barra nav { display: flex; gap: 22px; }
+.barra nav a { font-size: .85rem; text-decoration: none; letter-spacing: .08em; }
+.barra nav a:hover { color: var(--terracota); }
+
+/* Portada */
+.portada { text-align: center; padding: 18vh 6vw 14vh; }
+.portada h1 { font-size: clamp(3.2rem, 11vw, 6.5rem); letter-spacing: .4em; margin-right: -.4em; }
+.lema { margin-top: 10px; font-size: 1.1rem; font-style: italic; }
+.bajada { margin-top: 6px; color: var(--gris); }
+.boton {
+  display: inline-block; margin-top: 34px; padding: 13px 28px;
+  border: 1px solid var(--cafe); text-decoration: none; font-size: .78rem;
+  transition: background .2s, color .2s;
+}
+.boton:hover { background: var(--cafe); color: var(--hueso); }
+
+/* Qué es un decant */
+.explica { max-width: 760px; margin: 0 auto; padding: 0 6vw 10vh; text-align: center; }
+.explica h2 { font-size: 1.05rem; margin-bottom: 18px; }
+.formatos { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; margin-top: 32px; background: rgba(158,155,149,.35); border: 1px solid rgba(158,155,149,.35); }
+.formatos div { background: var(--hueso); padding: 22px 12px; display: grid; gap: 4px; }
+.formatos strong { font-family: var(--titulos); font-weight: 400; font-size: 1.5rem; letter-spacing: .15em; }
+.formatos small { color: var(--gris); font-size: .82rem; }
+
+/* Bloques */
+.bloque { padding: 8vh 6vw; border-top: 1px solid rgba(158,155,149,.3); }
+.titulo { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; margin-bottom: 28px; }
+.titulo h2 { font-size: clamp(1.4rem, 4vw, 2rem); }
+.titulo p { font-size: .72rem; color: var(--terracota); }
+
+/* Filtros */
+.filtros { display: grid; gap: 10px; margin-bottom: 30px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chips button {
+  background: none; border: 1px solid rgba(62,60,56,.35); color: var(--cafe);
+  padding: 8px 14px; font-size: .68rem; letter-spacing: .18em; cursor: pointer;
+}
+.chips button.activo { background: var(--cafe); color: var(--hueso); border-color: var(--cafe); }
+
+/* Grilla de decants */
+.grilla { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 22px; }
+.tarjeta { background: #FAF9F6; border: 1px solid rgba(158,155,149,.28); display: flex; flex-direction: column; }
+.tarjeta .foto { aspect-ratio: 3 / 4; background: var(--hueso-2); display: grid; place-items: center; padding: 6% 8% 0; }
+.tarjeta .foto img { width: 100%; height: 100%; object-fit: contain; }
+.tarjeta .placa { text-align: center; padding: 0 12px; }
+.tarjeta .placa span { display: block; font-family: var(--titulos); letter-spacing: .3em; font-size: 1.4rem; color: var(--gris); }
+.tarjeta .placa small { display: block; margin-top: 10px; font-family: var(--titulos); letter-spacing: .14em; font-size: .78rem; text-transform: uppercase; }
+.tarjeta .info { padding: 16px 16px 18px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+.tarjeta .marca-p { font-size: .68rem; letter-spacing: .2em; text-transform: uppercase; color: var(--gris); font-weight: 400; }
+.tarjeta h3 { font-size: .9rem; letter-spacing: .14em; line-height: 1.4; }
+.tarjeta .notas { font-size: .85rem; }
+.tarjeta .precios { display: flex; gap: 14px; margin-top: auto; padding-top: 10px; font-weight: 400; }
+.tarjeta .precios b { color: var(--terracota); font-weight: 700; }
+.tarjeta .pedir { margin-top: 10px; text-align: center; font-family: var(--titulos); text-transform: uppercase; letter-spacing: .2em; font-size: .66rem; padding: 10px; border: 1px solid var(--terracota); color: var(--cafe); text-decoration: none; }
+.tarjeta .pedir:hover { background: var(--terracota); color: #fff; }
+.tarjeta.agotado { opacity: .55; }
+.tarjeta.agotado .pedir { pointer-events: none; border-color: var(--gris); }
+.etiqueta { align-self: flex-start; font-size: .62rem; letter-spacing: .18em; text-transform: uppercase; color: var(--gris); border: 1px solid var(--gris); padding: 2px 8px; }
+
+.set { margin-top: 40px; padding: 26px; border: 1px solid rgba(158,155,149,.4); max-width: 620px; }
+.set h3 { font-size: .85rem; margin-bottom: 8px; }
+
+/* Botellas */
+.filtros-botellas { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 10px; margin-bottom: 26px; }
+.filtros-botellas input, .filtros-botellas select {
+  font: 300 .95rem var(--texto); color: var(--cafe);
+  background: #FAF9F6; border: 1px solid rgba(62,60,56,.3); padding: 11px 12px; border-radius: 0; appearance: none;
+}
+.lista { columns: 2 360px; column-gap: 48px; }
+.grupo { break-inside: avoid; margin-bottom: 28px; }
+.grupo h3 { font-size: .8rem; color: var(--terracota); margin-bottom: 8px; padding-bottom: 6px; border-bottom: 1px solid rgba(158,155,149,.35); }
+.item { display: flex; align-items: baseline; gap: 8px; padding: 4px 0; text-decoration: none; font-size: .92rem; }
+.item .nombre { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.item .puntos { flex: 1; border-bottom: 1px dotted var(--gris); transform: translateY(-4px); min-width: 16px; }
+.item .valor { font-weight: 400; white-space: nowrap; }
+.item:hover .nombre { color: var(--terracota); }
+.vacio { color: var(--gris); margin-bottom: 20px; }
+
+/* Cómo comprar */
+.pasos { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 26px; }
+.pasos li { display: grid; gap: 8px; }
+.pasos span { font-family: var(--titulos); font-size: 1.6rem; color: var(--terracota); letter-spacing: .1em; }
+.aviso { margin-top: 28px; color: var(--gris); font-size: .88rem; }
+
+footer { text-align: center; padding: 8vh 6vw 6vh; border-top: 1px solid rgba(158,155,149,.3); display: grid; gap: 6px; }
+footer .marca { font-size: 1.2rem; }
+footer .actualizado { color: var(--gris); font-size: .8rem; }
+
+@media (max-width: 640px) {
+  .barra nav { gap: 14px; }
+  .barra nav a { font-size: .78rem; }
+  .grilla { grid-template-columns: 1fr 1fr; gap: 12px; }
+  .tarjeta .info { padding: 12px; }
+  .tarjeta h3 { font-size: .78rem; }
+  .tarjeta .precios { flex-direction: column; gap: 0; font-size: .85rem; }
+  .filtros-botellas { grid-template-columns: 1fr 1fr; }
+  .filtros-botellas input { grid-column: 1 / -1; }
+  .lista { columns: 1; }
+}
+
+/* Versión PDF */
+@page { size: A4; margin: 14mm 12mm; }
+@media print {
+  body { background: var(--hueso); font-size: 10.5pt; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .barra, .filtros, .filtros-botellas, .pedir, .boton, #sin-resultados { display: none !important; }
+  .portada { padding: 30mm 0 18mm; }
+  .explica { padding-bottom: 10mm; }
+  .bloque { padding: 10mm 0; border: 0; }
+  #decants, #botellas { break-before: page; }
+  .grilla { grid-template-columns: repeat(4, 1fr); gap: 4mm; }
+  .tarjeta { break-inside: avoid; }
+  .tarjeta .info { padding: 3mm; }
+  .tarjeta h3 { font-size: 8.5pt; }
+  .tarjeta .notas { font-size: 8pt; }
+  .tarjeta .precios { font-size: 8.5pt; gap: 3mm; }
+  .lista { columns: 2; column-gap: 10mm; }
+  .item { font-size: 9pt; padding: 1px 0; }
+  .grupo { margin-bottom: 5mm; }
+  .comprar { break-before: page; }
+}

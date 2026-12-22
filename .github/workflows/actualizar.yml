@@ -1,0 +1,54 @@
+name: Actualizar catálogo
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"   # cada 30 minutos
+  workflow_dispatch: {}        # o a mano, desde la pestaña Actions
+  push:
+    paths:
+      - "index.html"
+      - "assets/**"
+      - "config.json"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: actualizar-catalogo
+  cancel-in-progress: false
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Leer la planilla y procesar fotos
+        run: |
+          pip install -q pillow
+          python scripts/build.py
+
+      - name: Generar PDF si hubo cambios
+        if: hashFiles('.cambios') != '' || github.event_name == 'push' || github.event_name == 'workflow_dispatch'
+        run: |
+          pip install -q playwright
+          python -m playwright install --with-deps chromium
+          python scripts/pdf.py
+
+      - name: Guardar cambios
+        run: |
+          rm -f .cambios
+          rm -rf .tmp
+          git config user.name "vaho-bot"
+          git config user.email "vaho-bot@users.noreply.github.com"
+          git add -A data fotos catalogo.pdf
+          if git diff --cached --quiet; then
+            echo "Nada para guardar."
+          else
+            git commit -m "Catálogo actualizado"
+            git push
+          fi
