@@ -67,8 +67,14 @@ def parsear(filas):
     return decants, botellas
 
 
+def link_directo(url):
+    """Convierte un link para compartir de Google Drive en uno de descarga directa."""
+    m = re.search(r"drive\.google\.com/(?:file/d/|open\?id=|uc\?.*id=)([\w-]+)", url)
+    return f"https://drive.google.com/uc?export=download&id={m.group(1)}" if m else url
+
+
 def descargar(url, destino):
-    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (VAHO catalogo)"})
+    req = urllib.request.Request(link_directo(url), headers={"User-Agent": "Mozilla/5.0 (VAHO catalogo)"})
     with urllib.request.urlopen(req, timeout=60) as r:
         destino.write_bytes(r.read())
 
