@@ -1,5 +1,5 @@
 {
- "huella": "0e2905b837209cac2961635ce731c7b339fdcbc495b0a01396cebd33590ba668",
+ "huella": "48c9afdfb7d73c5bc5edba097b55b73f8adff450c5bf713ea0c53996e5d26b2c",
  "actualizado": "21/12/2026",
  "decants": [
   {
@@ -10,7 +10,7 @@
    "stock": true,
    "p5": 15000,
    "p10": 29000,
-   "foto": ""
+   "foto": "fotos/jean-paul-gaultier-le-male-elixir.webp"
   },
   {
    "marca": "Azzaro",
@@ -20,7 +20,7 @@
    "stock": true,
    "p5": 13500,
    "p10": 25500,
-   "foto": ""
+   "foto": "fotos/azzaro-the-most-wanted-edp-intense.webp"
   },
   {
    "marca": "Armaf",
@@ -30,7 +30,7 @@
    "stock": true,
    "p5": 6500,
    "p10": 12000,
-   "foto": ""
+   "foto": "fotos/armaf-cdn-urban-man-elixir.webp"
   },
   {
    "marca": "Armaf",
@@ -40,7 +40,7 @@
    "stock": true,
    "p5": 6500,
    "p10": 11500,
-   "foto": ""
+   "foto": "fotos/armaf-club-de-nuit-sillage.webp"
   },
   {
    "marca": "Armaf",
@@ -50,7 +50,7 @@
    "stock": true,
    "p5": 6500,
    "p10": 11500,
-   "foto": ""
+   "foto": "fotos/armaf-odyssey-homme-white.webp"
   },
   {
    "marca": "Armaf",
@@ -60,7 +60,7 @@
    "stock": false,
    "p5": 5500,
    "p10": 10000,
-   "foto": ""
+   "foto": "fotos/armaf-odyssey-mega.webp"
   },
   {
    "marca": "Armaf",
@@ -70,7 +70,7 @@
    "stock": true,
    "p5": 6500,
    "p10": 12000,
-   "foto": ""
+   "foto": "fotos/armaf-odyssey-aqua.webp"
   },
   {
    "marca": "Armaf",
@@ -120,7 +120,7 @@
    "stock": true,
    "p5": 6500,
    "p10": 11500,
-   "foto": ""
+   "foto": "fotos/lattafa-art-of-universe.webp"
   },
   {
    "marca": "Maison Alhambra",
@@ -260,7 +260,7 @@
    "stock": true,
    "p5": 12500,
    "p10": 24500,
-   "foto": ""
+   "foto": "fotos/armani-acqua-di-gio-profondo-edp.webp"
   },
   {
    "marca": "Maison Alhambra",
@@ -270,7 +270,7 @@
    "stock": true,
    "p5": 5500,
    "p10": 10000,
-   "foto": ""
+   "foto": "fotos/maison-alhambra-jean-lowe-summer-vibes.webp"
   },
   {
    "marca": "Rasasi",
@@ -280,7 +280,7 @@
    "stock": true,
    "p5": 6000,
    "p10": 11000,
-   "foto": ""
+   "foto": "fotos/rasasi-hawas-tropical.webp"
   },
   {
    "marca": "Armaf",
@@ -290,7 +290,7 @@
    "stock": true,
    "p5": 5000,
    "p10": 9000,
-   "foto": ""
+   "foto": "fotos/armaf-fragaby-2.webp"
   },
   {
    "marca": "Maison Alhambra",
@@ -300,7 +300,7 @@
    "stock": true,
    "p5": 5000,
    "p10": 9000,
-   "foto": ""
+   "foto": "fotos/maison-alhambra-your-touch-fearless.webp"
   }
  ],
  "botellas": [
