@@ -145,7 +145,7 @@ footer .actualizado { color: var(--gris); font-size: .8rem; }
   .explica { padding-bottom: 10mm; }
   .bloque { padding: 10mm 0; border: 0; }
   #decants, #botellas { break-before: page; }
-  .grilla { grid-template-columns: repeat(4, 1fr); gap: 4mm; }
+  .grilla { grid-template-columns: repeat(5, 1fr); gap: 3mm; }
   .tarjeta { break-inside: avoid; }
   .tarjeta .info { padding: 3mm; }
   .tarjeta h3 { font-size: 8.5pt; }
