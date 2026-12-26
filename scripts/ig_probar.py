@@ -3,12 +3,23 @@ import json, os, urllib.request, urllib.error
 
 TOKEN = os.environ["IG_TOKEN"].strip()
 V = "v25.0"
-PRUEBAS = {
-    "me_businesses": f"https://graph.facebook.com/{V}/me/businesses?fields=id,name",
-    "me_ig_accounts": f"https://graph.facebook.com/{V}/me/instagram_accounts?fields=id,username",
-    "me_ig_field": f"https://graph.facebook.com/{V}/me?fields=instagram_accounts{{id,username}}",
-    "me_assigned": f"https://graph.facebook.com/{V}/me/assigned_business_asset_groups",
-}
+PRUEBAS = {}
+try:
+    with urllib.request.urlopen(f"https://graph.facebook.com/{V}/debug_token?input_token={TOKEN}&access_token={TOKEN}", timeout=30) as r:
+        d = json.load(r)["data"]
+    print("token OK tipo", d.get("type"), "vence", d.get("expires_at"))
+    ids = set()
+    for g in d.get("granular_scopes", []):
+        print("alcance OK", g.get("scope"), g.get("target_ids"))
+        ids.update(g.get("target_ids") or [])
+    for i in ids:
+        try:
+            with urllib.request.urlopen(f"https://graph.facebook.com/{V}/{i}?fields=id,username,followers_count,media_count&access_token={TOKEN}", timeout=30) as r:
+                print("cuenta OK", json.dumps(json.load(r), ensure_ascii=False))
+        except urllib.error.HTTPError as e:
+            print("cuenta ERROR", i, e.code, e.read().decode()[:200])
+except urllib.error.HTTPError as e:
+    print("debug ERROR", e.code, e.read().decode()[:300].replace(TOKEN, "***"))
 for nombre, url in PRUEBAS.items():
     try:
         with urllib.request.urlopen(url + f"&access_token={TOKEN}" if "?" in url else url + f"?access_token={TOKEN}", timeout=30) as r:
@@ -16,15 +27,3 @@ for nombre, url in PRUEBAS.items():
     except urllib.error.HTTPError as e:
         print(nombre, "ERROR", e.code, e.read().decode()[:300].replace(TOKEN, "***"))
 
-# Si aparece el portafolio, listar sus cuentas de Instagram
-try:
-    with urllib.request.urlopen(f"https://graph.facebook.com/{V}/me/businesses?fields=id&access_token={TOKEN}", timeout=30) as r:
-        for b in json.load(r).get("data", []):
-            for ruta in ("instagram_accounts", "owned_instagram_accounts", "instagram_business_accounts"):
-                try:
-                    with urllib.request.urlopen(f"https://graph.facebook.com/{V}/{b['id']}/{ruta}?fields=id,username&access_token={TOKEN}", timeout=30) as r2:
-                        print("negocio", ruta, "OK", json.dumps(json.load(r2))[:400])
-                except urllib.error.HTTPError as e:
-                    print("negocio", ruta, "ERROR", e.code, e.read().decode()[:200].replace(TOKEN, "***"))
-except Exception as e:
-    print("negocio ERROR", e)
