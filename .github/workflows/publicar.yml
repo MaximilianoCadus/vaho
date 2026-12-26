@@ -1,0 +1,46 @@
+name: Publicar en Instagram
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"   # revisa cada 15 minutos; solo publica lo aprobado cuyo horario llegó
+  workflow_dispatch:
+    inputs:
+      probar_semana:
+        description: "Solo prueba (no publica): semana, ej. 2026-12-28"
+        required: false
+      probar_id:
+        description: "Solo prueba (no publica): id de la pieza, ej. p1"
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: vaho-repo
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Publicar
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+        run: |
+          if [ -n "${{ inputs.probar_id }}" ]; then
+            python scripts/ig_publicar.py --probar "${{ inputs.probar_semana }}" "${{ inputs.probar_id }}"
+          else
+            python scripts/ig_publicar.py
+          fi
+      - name: Guardar estado
+        run: |
+          git config user.name "vaho-bot"
+          git config user.email "vaho-bot@users.noreply.github.com"
+          git add -A contenido
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Estado de publicaciones"
+          git pull --rebase -q && git push

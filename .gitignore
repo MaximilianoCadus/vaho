@@ -1,3 +1,4 @@
 .tmp/
 .cambios
 __pycache__/
+contenido/plantillas/_tmp.html

@@ -1,0 +1,37 @@
+@font-face { font-family: "Montserrat"; font-weight: 300; src: url("../../assets/fonts/montserrat-latin-300-normal.woff2") format("woff2"); }
+@font-face { font-family: "Montserrat"; font-weight: 400; src: url("../../assets/fonts/montserrat-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Montserrat"; font-weight: 500; src: url("../../assets/fonts/montserrat-latin-500-normal.woff2") format("woff2"); }
+@font-face { font-family: "Lato"; font-weight: 400; src: url("../../assets/fonts/lato-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Lato"; font-weight: 700; src: url("../../assets/fonts/lato-latin-700-normal.woff2") format("woff2"); }
+
+:root {
+  --cafe: #3E3C38; --hueso: #F2F0EB; --terracota: #BC8F78; --terracota-texto: #8E5C45;
+  --gris: #6B6862; --linea: #D6D1C7; --claro-sobre-cafe: #D9D4CA; --gris-sobre-cafe: #BDB8AE;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { font-family: "Lato", sans-serif; -webkit-font-smoothing: antialiased; }
+.pieza { position: relative; overflow: hidden; }
+.post { width: 1080px; height: 1350px; }
+.historia { width: 1080px; height: 1920px; }
+.claro { background: var(--hueso); color: var(--cafe); }
+.oscuro { background: var(--cafe); color: var(--hueso); }
+.titulo { margin: 0; font-family: "Montserrat", sans-serif; font-weight: 300; text-transform: uppercase; letter-spacing: 0.16em; line-height: 1.12; }
+.etiqueta { margin: 0; font-family: "Montserrat", sans-serif; font-weight: 500; text-transform: uppercase; letter-spacing: 0.38em; font-size: 24px; }
+.claro .etiqueta { color: var(--terracota-texto); }
+.oscuro .etiqueta { color: var(--terracota); }
+.marca { margin: 0; font-family: "Montserrat", sans-serif; font-weight: 400; text-transform: uppercase; letter-spacing: 0.34em; font-size: 22px; color: var(--gris); }
+.oscuro .marca { color: var(--gris-sobre-cafe); }
+.texto { margin: 0; font-size: 30px; line-height: 1.45; }
+.claro .texto { color: #5A5751; }
+.oscuro .texto { color: var(--claro-sobre-cafe); }
+.notas { margin: 0; font-size: 32px; letter-spacing: 0.03em; }
+.claro .notas { color: var(--terracota-texto); }
+.oscuro .notas { color: var(--terracota); }
+.pie { margin: 0; font-family: "Montserrat", sans-serif; font-size: 20px; letter-spacing: 0.28em; text-transform: uppercase; color: var(--gris); }
+.oscuro .pie { color: var(--gris-sobre-cafe); }
+.raya { width: 56px; height: 2px; background: var(--terracota); }
+.logo { width: 150px; height: auto; display: block; }
+.frascos { display: flex; align-items: flex-end; justify-content: center; }
+.frascos img { height: 460px; width: auto; }
+.frascos.solapados img + img { margin-left: -130px; }

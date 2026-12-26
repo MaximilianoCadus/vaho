@@ -1,0 +1,44 @@
+{
+  "semana": "2026-12-28",
+  "piezas": [
+    {
+      "id": "h1", "tipo": "historia", "fecha": "2026-12-28", "hora": "13:00", "estado": "pendiente",
+      "placas": [{"plantilla": "historia_catalogo", "titulo": "Catálogo actualizado", "texto": "30 decants de 5 y 10 ml\ny más de 400 perfumes por encargo",
+        "frascos": ["rasasi-hawas-verde", "lattafa-asad-bourbon", "french-avenue-liquid-brun-limited-edition", "armaf-club-de-nuit-sillage", "dumont-nitro-red"]}]
+    },
+    {
+      "id": "p1", "tipo": "post", "fecha": "2026-12-29", "hora": "20:00", "estado": "pendiente",
+      "caption": "PARA BRINDAR.\n\nTres perfumes cálidos y con presencia para despedir el año: Asad Bourbon, Liquid Brun Limited Edition y Nitro Red.\n\n¿Con cuál recibís el 2027? Te leemos en comentarios.\n\nDecants de 5 y 10 ml. Pedilos por mensaje directo o desde el link de la bio.\n\n#perfumesrosario #decantsrosario #decants #perfumesarabes #añonuevo #vaho",
+      "placas": [{"plantilla": "post_seleccion", "arriba": "31 · 12", "etiqueta": "Para brindar", "titulo": "Empezá el 2027 con tu firma",
+        "texto": "Asad Bourbon · Liquid Brun · Nitro Red. Cálidos, dulces y con presencia para la noche.",
+        "frascos": ["lattafa-asad-bourbon", "french-avenue-liquid-brun-limited-edition", "dumont-nitro-red"]}]
+    },
+    {
+      "id": "h2", "tipo": "historia", "fecha": "2026-12-29", "hora": "21:00", "estado": "pendiente",
+      "placas": [{"plantilla": "historia_foto", "foto": "fotos/decants-bolsa.jpg", "etiqueta": "Detrás de escena", "titulo": "Así llega tu pedido", "texto": "Etiquetado a mano y en bolsa sellada."}]
+    },
+    {
+      "id": "h3", "tipo": "historia", "fecha": "2026-12-30", "hora": "13:00", "estado": "pendiente",
+      "placas": [{"plantilla": "historia_pregunta", "etiqueta": "Para recibir el año", "pregunta": "¿Cuál elegirías?",
+        "opciones": [{"frasco": "french-avenue-liquid-brun-limited-edition", "nombre": "Liquid Brun", "notas": "Vainilla · canela · cálido"},
+                     {"frasco": "lattafa-asad-bourbon", "nombre": "Asad Bourbon", "notas": "Vainilla · cacao · dulce"}]}]
+    },
+    {
+      "id": "h4", "tipo": "historia", "fecha": "2026-12-31", "hora": "13:00", "estado": "pendiente",
+      "placas": [{"plantilla": "historia_foto", "foto": "fotos/dubai-night.jpg", "foco": "50% 40%", "etiqueta": "31 · 12", "titulo": "Gracias por este año", "texto": "Nos vemos en 2027 con más aromas para descubrir."}]
+    },
+    {
+      "id": "p2", "tipo": "post", "fecha": "2027-01-01", "hora": "20:00", "estado": "pendiente",
+      "caption": "CÍTRICO. MARINO. DULCE.\n\nAtlantis Extrait de French Avenue: fresco para el calor, pero con un fondo dulce que lo hace durar más de lo que esperás.\n\nIdeal para el día a día del verano.\n\nDecants de 5 y 10 ml. Escribinos por mensaje directo.\n\n#perfumesrosario #decantsrosario #frenchavenue #atlantis #perfumesdeverano #vaho",
+      "placas": [{"plantilla": "post_producto", "foto": "fotos/atlantis.jpg", "marca": "French Avenue", "nombre": "Atlantis", "notas": "Cítrico. Marino. Dulce."}]
+    },
+    {
+      "id": "h5", "tipo": "historia", "fecha": "2027-01-01", "hora": "21:00", "estado": "pendiente",
+      "placas": [{"plantilla": "historia_producto", "frasco": "armaf-club-de-nuit-sillage", "etiqueta": "Para el verano", "marca": "Armaf", "nombre": "Club de Nuit Sillage", "notas": "Cítrico. Amaderado. Limpio.", "precio": "5 ml $6.500 · 10 ml $11.500"}]
+    },
+    {
+      "id": "h6", "tipo": "historia", "fecha": "2027-01-02", "hora": "13:00", "estado": "pendiente",
+      "placas": [{"plantilla": "historia_producto", "frasco": "rasasi-hawas-verde", "etiqueta": "Fresco para el calor", "marca": "Rasasi", "nombre": "Hawas Verde", "notas": "Cítrico. Verde. Amaderado."}]
+    }
+  ]
+}
