@@ -46,8 +46,8 @@ def normalizar(src, nombre, out_dir, solo_webp=False):
         lienzo.save(out / f"{nombre}.png")
     grande, esc = encajar(im, HD)
     grande.save(out / "hd" / f"{nombre}.webp", quality=92, method=6)
-    if esc > 1.15:
-        print(f"Aviso: la foto de origen de {nombre} es chica ({im.width}x{im.height}); la versión HD queda estirada.")
+    if im.height < 700:  # Instagram muestra el frasco hasta 640 px de alto
+        print(f"Aviso: la foto de origen de {nombre} es chica ({im.width}x{im.height}); en Instagram se ve algo blanda.")
     return out / f"{nombre}.webp"
 
 
