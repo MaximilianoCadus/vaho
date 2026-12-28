@@ -215,7 +215,6 @@ dialog::backdrop { background: rgba(40, 38, 35, .55); }
 .cuentas .total { font-weight: 700; font-size: 1.2rem; }
 fieldset { border: 0; margin-bottom: 18px; }
 legend { margin-bottom: 8px; }
-.nota { margin-top: 10px; font-size: .92rem; color: var(--gris-texto); }
 .opciones { display: flex; flex-wrap: wrap; gap: 8px; }
 .opciones label { position: relative; cursor: pointer; }
 .opciones input { position: absolute; inset: 0; opacity: 0; cursor: pointer; }

@@ -192,7 +192,6 @@ function pintarPedido(c) {
     r.append(el("dt", "", t), el("dd", "", v));
     return r;
   }));
-  $("nota-tarjeta").hidden = pedido.pago !== "Tarjeta";
   $("enviar").href = linkWhatsApp(mensajePedido(c));
 }
 
@@ -209,7 +208,7 @@ function mensajePedido(c) {
   if (c.sena) m.push(`Seña de las botellas (50%): ${pesos(c.sena)}`);
   if (pedido.entrega || pedido.pago) m.push("");
   if (pedido.entrega) m.push(`Entrega: ${pedido.entrega}`);
-  if (pedido.pago) m.push(`Pago: ${pedido.pago}${pedido.pago === "Tarjeta" ? " (pasame el total con tarjeta)" : ""}`);
+  if (pedido.pago) m.push(`Pago: ${pedido.pago}`);
   return m.join("\n");
 }
 
