@@ -7,6 +7,7 @@ on:
       - "contenido/*/fotos/**"
       - "contenido/plantillas/**"
       - "scripts/contenido.py"
+      - "fotos/hd/**"
   workflow_dispatch: {}
 
 permissions:
@@ -26,7 +27,7 @@ jobs:
           python-version: "3.12"
       - name: Generar imágenes y vista previa
         run: |
-          pip install -q playwright
+          pip install -q playwright pillow
           python -m playwright install --with-deps chromium
           python scripts/contenido.py
       - name: Guardar

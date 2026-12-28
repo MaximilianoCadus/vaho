@@ -14,6 +14,7 @@ on:
 
 permissions:
   contents: write
+  actions: write   # para avisarle al contenido cuando hay fotos HD nuevas
 
 concurrency:
   group: vaho-repo
@@ -51,6 +52,10 @@ jobs:
           if git diff --cached --quiet; then
             echo "Nada para guardar."
           else
+            hd=$(git diff --cached --name-only | grep -c '^fotos/hd/' || true)
             git commit -m "Catálogo actualizado"
             git pull --rebase -q && git push
+            if [ "$hd" -gt 0 ]; then gh workflow run contenido.yml; fi
           fi
+        env:
+          GH_TOKEN: ${{ github.token }}

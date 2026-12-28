@@ -6,14 +6,16 @@ Uso: python scripts/contenido.py            (todas las semanas con cambios)
 Cada pieza del plan tiene una o más "placas"; cada placa usa una plantilla de PLANTILLAS.
 Las imágenes salen en contenido/<semana>/render/ y la vista previa en contenido/<semana>/index.html.
 """
-import hashlib, html, json, sys
+import hashlib, html, io, json, sys
 from datetime import date
 from pathlib import Path
+
+from PIL import Image
 
 RAIZ = Path(__file__).resolve().parent.parent
 CONT = RAIZ / "contenido"
 PLANT = CONT / "plantillas"
-VERSION = "4"  # subir si cambia el diseño de las plantillas, para regenerar todo
+VERSION = "5"  # subir si cambia el diseño de las plantillas, para regenerar todo
 
 DIAS = ["lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo"]
 
@@ -37,7 +39,9 @@ class Ctx:
         return uri(p)
 
     def frasco(self, slug):
-        p = RAIZ / "fotos" / f"{slug}.webp"
+        p = RAIZ / "fotos" / "hd" / f"{slug}.webp"  # la grande, si ya está
+        if not p.exists():
+            p = RAIZ / "fotos" / f"{slug}.webp"
         if not p.exists():
             raise FileNotFoundError(f"No hay foto de catálogo para '{slug}' (fotos/{slug}.webp)")
         return uri(p)
@@ -219,7 +223,10 @@ def pagina(clases, cuerpo):
 # ---------- Render ----------
 
 def huella(placa_):
-    return hashlib.sha256((VERSION + json.dumps(placa_, sort_keys=True, ensure_ascii=False)).encode()).hexdigest()[:16]
+    # Incluye qué foto de frasco se usa: cuando llega la versión HD, la pieza se regenera sola
+    texto = json.dumps(placa_, sort_keys=True, ensure_ascii=False)
+    hd = sorted(f.stem for f in (RAIZ / "fotos" / "hd").glob("*.webp") if f'"{f.stem}"' in texto)
+    return hashlib.sha256((VERSION + texto + ",".join(hd)).encode()).hexdigest()[:16]
 
 
 def renderizar_semana(sem: Path, page):
@@ -246,7 +253,10 @@ def renderizar_semana(sem: Path, page):
             page.goto(tmp.as_uri())
             page.evaluate("document.fonts.ready")
             page.wait_for_function("[...document.images].every(i => i.complete)", timeout=20000)
-            page.screenshot(path=str(out / nombre), type="jpeg", quality=92, clip={"x": 0, "y": 0, "width": 1080, "height": alto})
+            # Se captura al doble y se achica: textos finos más limpios. JPG sin submuestreo de color.
+            crudo = page.screenshot(type="png", clip={"x": 0, "y": 0, "width": 1080, "height": alto})
+            img = Image.open(io.BytesIO(crudo)).convert("RGB").resize((1080, alto), Image.LANCZOS)
+            img.save(out / nombre, "JPEG", quality=95, subsampling=0, optimize=True)
             huellas[nombre] = h
             hechos += 1
     tmp.unlink(missing_ok=True)
@@ -298,7 +308,7 @@ def main():
     semanas = [CONT / a for a in sys.argv[1:]] or sorted(p.parent for p in CONT.glob("*/plan.json"))
     with sync_playwright() as pw:
         b = pw.chromium.launch()
-        page = b.new_page(device_scale_factor=1)
+        page = b.new_page(device_scale_factor=2)
         for s in semanas:
             renderizar_semana(s, page)
         b.close()

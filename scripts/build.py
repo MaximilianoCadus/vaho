@@ -86,8 +86,9 @@ def procesar_fotos(decants):
     for d in decants:
         s = slug(f"{d['marca']} {d['perfume']}")
         archivo = FOTOS / f"{s}.webp"
+        hd = FOTOS / "hd" / f"{s}.webp"
         link = d.pop("link_foto")
-        if link and origen.get(s) != link:
+        if link and (origen.get(s) != link or not hd.exists()):
             try:
                 crudo = tmp / f"{s}.img"
                 descargar(link, crudo)
