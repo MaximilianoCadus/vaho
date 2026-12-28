@@ -1,5 +1,5 @@
 {
- "huella": "48c9afdfb7d73c5bc5edba097b55b73f8adff450c5bf713ea0c53996e5d26b2c",
+ "huella": "2fef21443fc84b7e66f9481772cb7227394ff04465f3e3da5d1dcca5cd9f0f51",
  "actualizado": "28/12/2026",
  "decants": [
   {
@@ -8,8 +8,8 @@
    "notas": "Miel, vainilla, tabaco",
    "genero": "Masculino",
    "stock": true,
-   "p5": 15000,
-   "p10": 29000,
+   "p5": 16000,
+   "p10": 30500,
    "foto": "fotos/jean-paul-gaultier-le-male-elixir.webp"
   },
   {
@@ -18,8 +18,8 @@
    "notas": "Caramelo, especiado, cálido",
    "genero": "Masculino",
    "stock": true,
-   "p5": 13500,
-   "p10": 25500,
+   "p5": 14000,
+   "p10": 27000,
    "foto": "fotos/azzaro-the-most-wanted-edp-intense.webp"
   },
   {
@@ -28,8 +28,8 @@
    "notas": "Cítrico, herbal, cálido",
    "genero": "Masculino",
    "stock": true,
-   "p5": 6500,
-   "p10": 12000,
+   "p5": 7000,
+   "p10": 12500,
    "foto": "fotos/armaf-cdn-urban-man-elixir.webp"
   },
   {
@@ -38,8 +38,8 @@
    "notas": "Cítrico, amaderado, limpio",
    "genero": "Unisex",
    "stock": true,
-   "p5": 6500,
-   "p10": 11500,
+   "p5": 7000,
+   "p10": 12500,
    "foto": "fotos/armaf-club-de-nuit-sillage.webp"
   },
   {
@@ -48,8 +48,8 @@
    "notas": "Especiado, amaderado, cálido",
    "genero": "Masculino",
    "stock": true,
-   "p5": 6500,
-   "p10": 11500,
+   "p5": 7000,
+   "p10": 12000,
    "foto": "fotos/armaf-odyssey-homme-white.webp"
   },
   {
@@ -58,8 +58,8 @@
    "notas": "Cítrico, herbal, fresco",
    "genero": "Masculino",
    "stock": false,
-   "p5": 5500,
-   "p10": 10000,
+   "p5": 6000,
+   "p10": 10500,
    "foto": "fotos/armaf-odyssey-mega.webp"
   },
   {
@@ -68,8 +68,8 @@
    "notas": "Marino, cítrico, ligero",
    "genero": "Masculino",
    "stock": true,
-   "p5": 6500,
-   "p10": 12000,
+   "p5": 7000,
+   "p10": 12500,
    "foto": "fotos/armaf-odyssey-aqua.webp"
   },
   {
@@ -78,8 +78,8 @@
    "notas": "Cítrico, fresco, jengibre",
    "genero": "Unisex",
    "stock": true,
-   "p5": 7500,
-   "p10": 13500,
+   "p5": 8000,
+   "p10": 14500,
    "foto": "fotos/armaf-dunescape.webp"
   },
   {
@@ -88,8 +88,8 @@
    "notas": "Vainilla, cacao, dulce",
    "genero": "Masculino",
    "stock": true,
-   "p5": 6500,
-   "p10": 12000,
+   "p5": 7000,
+   "p10": 12500,
    "foto": "fotos/lattafa-asad-bourbon.webp"
   },
   {
@@ -98,8 +98,8 @@
    "notas": "Frutal, dulce, cremoso",
    "genero": "Unisex",
    "stock": true,
-   "p5": 5500,
-   "p10": 10000,
+   "p5": 6000,
+   "p10": 10500,
    "foto": "fotos/lattafa-honor-glory.webp"
   },
   {
@@ -108,8 +108,8 @@
    "notas": "Amaderado, vainilla, intenso",
    "genero": "Unisex",
    "stock": true,
-   "p5": 4500,
-   "p10": 8000,
+   "p5": 5000,
+   "p10": 8500,
    "foto": "fotos/lattafa-ameer-al-oudh.webp"
   },
   {
@@ -118,8 +118,8 @@
    "notas": "Cítrico, frutal, fresco",
    "genero": "Unisex",
    "stock": true,
-   "p5": 6500,
-   "p10": 11500,
+   "p5": 7000,
+   "p10": 12000,
    "foto": "fotos/lattafa-art-of-universe.webp"
   },
   {
@@ -128,8 +128,8 @@
    "notas": "Frutal, cítrico, amaderado",
    "genero": "Unisex",
    "stock": true,
-   "p5": 5500,
-   "p10": 10000,
+   "p5": 6000,
+   "p10": 10500,
    "foto": "fotos/maison-alhambra-sceptre-malachite.webp"
   },
   {
@@ -138,8 +138,8 @@
    "notas": "Frutal, dulce, vainilla",
    "genero": "Masculino",
    "stock": true,
-   "p5": 8500,
-   "p10": 15500,
+   "p5": 9000,
+   "p10": 17000,
    "foto": "fotos/bharara-king-edp.webp"
   },
   {
@@ -149,7 +149,7 @@
    "genero": "Masculino",
    "stock": true,
    "p5": 7000,
-   "p10": 12500,
+   "p10": 13000,
    "foto": "fotos/bharara-rome-extradose.webp"
   },
   {
@@ -158,8 +158,8 @@
    "notas": "Frutal, dulce, herbal",
    "genero": "Masculino",
    "stock": true,
-   "p5": 8500,
-   "p10": 15500,
+   "p5": 9000,
+   "p10": 17000,
    "foto": "fotos/afnan-9pm-night-out.webp"
   },
   {
@@ -168,8 +168,8 @@
    "notas": "Coco, cítrico, dulce",
    "genero": "Unisex",
    "stock": true,
-   "p5": 5500,
-   "p10": 10000,
+   "p5": 6000,
+   "p10": 10500,
    "foto": "fotos/rayhaan-aquatica.webp"
   },
   {
@@ -178,8 +178,8 @@
    "notas": "Tropical, frutal, dulce",
    "genero": "Masculino",
    "stock": true,
-   "p5": 5500,
-   "p10": 10000,
+   "p5": 6000,
+   "p10": 10500,
    "foto": "fotos/rayhaan-tropical-vibe.webp"
   },
   {
@@ -189,7 +189,7 @@
    "genero": "Masculino",
    "stock": false,
    "p5": 7000,
-   "p10": 12500,
+   "p10": 13000,
    "foto": "fotos/rayhaan-italia.webp"
   },
   {
@@ -198,8 +198,8 @@
    "notas": "Rosas, amaderado, cálido",
    "genero": "Unisex",
    "stock": true,
-   "p5": 8000,
-   "p10": 15000,
+   "p5": 8500,
+   "p10": 16000,
    "foto": "fotos/al-haramain-dubai-night.webp"
   },
   {
@@ -208,8 +208,8 @@
    "notas": "Marino, frutal, cálido",
    "genero": "Masculino",
    "stock": true,
-   "p5": 6500,
-   "p10": 12000,
+   "p5": 7000,
+   "p10": 12500,
    "foto": "fotos/dumont-nitro-red.webp"
   },
   {
@@ -218,8 +218,8 @@
    "notas": "Cítrico, marino, dulce",
    "genero": "Unisex",
    "stock": true,
-   "p5": 7000,
-   "p10": 13000,
+   "p5": 7500,
+   "p10": 14000,
    "foto": "fotos/french-avenue-atlantis-extrait.webp"
   },
   {
@@ -228,8 +228,8 @@
    "notas": "Vainilla, canela, cálido",
    "genero": "Unisex",
    "stock": true,
-   "p5": 6500,
-   "p10": 11500,
+   "p5": 7000,
+   "p10": 12500,
    "foto": "fotos/french-avenue-liquid-brun-limited-edition.webp"
   },
   {
@@ -238,8 +238,8 @@
    "notas": "Fresco, especiado, amaderado",
    "genero": "Masculino",
    "stock": true,
-   "p5": 6500,
-   "p10": 12000,
+   "p5": 7000,
+   "p10": 12500,
    "foto": "fotos/rasasi-hawas-kobra.webp"
   },
   {
@@ -248,8 +248,8 @@
    "notas": "Cítrico, verde, amaderado",
    "genero": "Masculino",
    "stock": true,
-   "p5": 7500,
-   "p10": 13500,
+   "p5": 8000,
+   "p10": 14500,
    "foto": "fotos/rasasi-hawas-verde.webp"
   },
   {
@@ -258,8 +258,8 @@
    "notas": "Marino, fresco, herbal",
    "genero": "Masculino",
    "stock": true,
-   "p5": 12500,
-   "p10": 24500,
+   "p5": 13500,
+   "p10": 26000,
    "foto": "fotos/armani-acqua-di-gio-profondo-edp.webp"
   },
   {
@@ -268,8 +268,8 @@
    "notas": "Cítrico, frutal, herbal",
    "genero": "Unisex",
    "stock": true,
-   "p5": 5500,
-   "p10": 10000,
+   "p5": 6000,
+   "p10": 10500,
    "foto": "fotos/maison-alhambra-jean-lowe-summer-vibes.webp"
   },
   {
@@ -278,8 +278,8 @@
    "notas": "Coco, higo, fresco",
    "genero": "Masculino",
    "stock": true,
-   "p5": 6000,
-   "p10": 11000,
+   "p5": 6500,
+   "p10": 11500,
    "foto": "fotos/rasasi-hawas-tropical.webp"
   },
   {
@@ -288,8 +288,8 @@
    "notas": "Frutal, floral, cálido",
    "genero": "Unisex",
    "stock": true,
-   "p5": 5000,
-   "p10": 9000,
+   "p5": 5500,
+   "p10": 10000,
    "foto": "fotos/armaf-fragaby-2.webp"
   },
   {
@@ -298,8 +298,8 @@
    "notas": "Amaderado, especiado, seco",
    "genero": "Unisex",
    "stock": true,
-   "p5": 5000,
-   "p10": 9000,
+   "p5": 5500,
+   "p10": 10000,
    "foto": "fotos/maison-alhambra-your-touch-fearless.webp"
   }
  ],
