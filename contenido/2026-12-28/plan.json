@@ -6,7 +6,7 @@
       "tipo": "historia",
       "fecha": "2026-12-28",
       "hora": "13:00",
-      "estado": "aprobado",
+      "estado": "publicado",
       "placas": [
         {
           "plantilla": "historia_catalogo",
@@ -20,7 +20,9 @@
             "dumont-nitro-red"
           ]
         }
-      ]
+      ],
+      "ig_id": "18107164322558671",
+      "publicado_en": "2026-12-28T16:42-03:00"
     },
     {
       "id": "p1",
