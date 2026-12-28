@@ -11,7 +11,7 @@
         {
           "plantilla": "historia_catalogo",
           "titulo": "Catálogo actualizado",
-          "texto": "Decants y perfumes por encargo.\nMiralo completo.",
+          "texto": "Decants y perfumes.\nMiralo completo.",
           "frascos": [
             "rasasi-hawas-verde",
             "lattafa-asad-bourbon",
@@ -118,7 +118,7 @@
           "marca": "French Avenue",
           "nombre": "Atlantis",
           "notas": "Cítrico. Marino. Dulce.",
-          "foco": "50% 45%",
+          "foco": "50% 42%",
           "pie": "Tu firma invisible.",
           "pie_der": ""
         }
