@@ -13,7 +13,7 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parent.parent
 CONT = RAIZ / "contenido"
 PLANT = CONT / "plantillas"
-VERSION = "3"  # subir si cambia el diseño de las plantillas, para regenerar todo
+VERSION = "4"  # subir si cambia el diseño de las plantillas, para regenerar todo
 
 DIAS = ["lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo"]
 
