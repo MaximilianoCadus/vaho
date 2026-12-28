@@ -61,8 +61,8 @@ def post_producto(p, c):
     <p class="notas">{e(p.get('notas'))}</p>
   </div>
   <div style="display:flex;justify-content:space-between;align-items:flex-end;border-top:1px solid var(--linea);padding-top:22px">
-    <p style="margin:0;font-size:26px">{e(p.get('pie', 'Decants de 5 y 10 ml'))}</p>
-    <p class="pie">{e(p.get('pie_der', 'Pedilo por MD'))}</p>
+    <p style="margin:0;font-size:26px">{e(p.get('pie', 'Tu firma invisible.'))}</p>
+    <p class="pie">{e(p.get('pie_der', ''))}</p>
   </div>
 </div>"""
 
@@ -171,7 +171,7 @@ def historia_pregunta(p, c):
     <h2 class="titulo" style="font-size:{p.get('tamano', 80)}px;letter-spacing:0.14em;line-height:1.15">{e(p['pregunta'])}</h2>
   </div>
   <div style="display:grid;grid-template-columns:1fr 1fr;gap:32px;width:100%">{ops}</div>
-  <p class="pie" style="font-size:24px">{e(p.get('pie', 'Contanos por mensaje'))}</p>
+  <p class="pie" style="font-size:24px">{e(p.get('pie', ''))}</p>
 </div>"""
 
 
