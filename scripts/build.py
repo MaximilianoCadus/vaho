@@ -73,10 +73,22 @@ def link_directo(url):
     return f"https://drive.google.com/uc?export=download&id={m.group(1)}" if m else url
 
 
+def mejor_calidad(url):
+    """Algunas tiendas sirven la misma foto en más resolución cambiando la URL."""
+    return url.replace("/detail_main_lq/", "/detail_main_hq/")  # Notino
+
+
 def descargar(url, destino):
-    req = urllib.request.Request(link_directo(url), headers={"User-Agent": "Mozilla/5.0 (VAHO catalogo)"})
-    with urllib.request.urlopen(req, timeout=60) as r:
-        destino.write_bytes(r.read())
+    url = link_directo(url)
+    for intento in dict.fromkeys([mejor_calidad(url), url]):  # primero la grande; si falla, la original
+        try:
+            req = urllib.request.Request(intento, headers={"User-Agent": "Mozilla/5.0 (VAHO catalogo)"})
+            with urllib.request.urlopen(req, timeout=60) as r:
+                destino.write_bytes(r.read())
+            return
+        except Exception:
+            if intento == url:
+                raise
 
 
 def procesar_fotos(decants):
