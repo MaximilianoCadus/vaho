@@ -225,7 +225,7 @@ def pagina(clases, cuerpo):
 def huella(placa_):
     # Incluye qué foto de frasco se usa: cuando llega la versión HD, la pieza se regenera sola
     texto = json.dumps(placa_, sort_keys=True, ensure_ascii=False)
-    hd = sorted(f.stem for f in (RAIZ / "fotos" / "hd").glob("*.webp") if f'"{f.stem}"' in texto)
+    hd = sorted(f"{f.stem}:{f.stat().st_size}" for f in (RAIZ / "fotos" / "hd").glob("*.webp") if f'"{f.stem}"' in texto)
     return hashlib.sha256((VERSION + texto + ",".join(hd)).encode()).hexdigest()[:16]
 
 
