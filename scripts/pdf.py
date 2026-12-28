@@ -25,11 +25,16 @@ def main():
                 pagina.route("**/*", lambda r: r.abort() if "fonts.g" in r.request.url else r.continue_())
             pagina.goto("http://127.0.0.1:8765/index.html", wait_until="domcontentloaded")
             pagina.wait_for_selector("body[data-listo='1']", timeout=30000)
-            # Espera fuentes e imágenes, pero nunca más de 10 segundos
+            # En la web las fotos cargan al bajar (lazy); para el PDF se fuerzan todas
+            pagina.evaluate("document.querySelectorAll('img[loading=lazy]').forEach(i => i.loading = 'eager')")
+            # Espera fuentes e imágenes, pero nunca más de 30 segundos
             pagina.evaluate("""Promise.race([
                 Promise.all([document.fonts.ready,
                              ...[...document.images].map(i => i.decode().catch(() => null))]),
-                new Promise(r => setTimeout(r, 10000))])""")
+                new Promise(r => setTimeout(r, 30000))])""")
+            faltan = pagina.evaluate("[...document.images].filter(i => !i.complete || !i.naturalWidth).length")
+            if faltan:
+                print(f"Aviso: {faltan} imágenes no cargaron")
             pagina.emulate_media(media="print")
             pagina.pdf(path=str(RAIZ / "catalogo.pdf"), format="A4", print_background=True,
                        prefer_css_page_size=True)

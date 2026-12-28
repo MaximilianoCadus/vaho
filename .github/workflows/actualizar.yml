@@ -9,6 +9,8 @@ on:
       - "index.html"
       - "assets/**"
       - "config.json"
+      - "scripts/build.py"
+      - "scripts/pdf.py"
 
 permissions:
   contents: write
