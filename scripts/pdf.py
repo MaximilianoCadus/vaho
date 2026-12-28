@@ -1,6 +1,5 @@
 """Genera catalogo.pdf a partir de la misma página web (versión de impresión)."""
 import functools
-import os
 import http.server
 import threading
 from pathlib import Path
@@ -21,12 +20,10 @@ def main():
         with sync_playwright() as p:
             navegador = p.chromium.launch()
             pagina = navegador.new_page()
-            if os.environ.get("VAHO_SIN_FUENTES"):  # pruebas sin internet
-                pagina.route("**/*", lambda r: r.abort() if "fonts.g" in r.request.url else r.continue_())
             pagina.goto("http://127.0.0.1:8765/index.html", wait_until="domcontentloaded")
             pagina.wait_for_selector("body[data-listo='1']", timeout=30000)
-            # En la web las fotos cargan al bajar (lazy); para el PDF se fuerzan todas
-            pagina.evaluate("document.querySelectorAll('img[loading=lazy]').forEach(i => i.loading = 'eager')")
+            # Despliega marcas y preguntas, y carga todas las fotos (en la web cargan al bajar)
+            pagina.evaluate("window.prepararPDF()")
             # Espera fuentes e imágenes, pero nunca más de 30 segundos
             pagina.evaluate("""Promise.race([
                 Promise.all([document.fonts.ready,

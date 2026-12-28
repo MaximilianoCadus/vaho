@@ -4,5 +4,15 @@
   "whatsapp_numero": "5493412560098",
   "instagram": "vaho.ar",
   "ig_user_id": "17841478186588289",
-  "pages_url": "https://vaho.com.ar"
+  "pages_url": "https://vaho.com.ar",
+  "sets": [
+    {
+      "desde": 3,
+      "descuento": 10
+    },
+    {
+      "desde": 5,
+      "descuento": 15
+    }
+  ]
 }
