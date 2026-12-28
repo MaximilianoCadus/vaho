@@ -222,6 +222,18 @@ def pagina(clases, cuerpo):
 
 # ---------- Render ----------
 
+def precio_vigente(pl):
+    """Si la placa muestra precio de un frasco del catálogo, usa siempre el precio actual, no el escrito en el plan."""
+    if not (pl.get("precio") and pl.get("frasco")):
+        return pl
+    datos = json.loads((RAIZ / "data" / "catalogo.json").read_text(encoding="utf-8"))
+    d = next((d for d in datos["decants"] if d["foto"] == f"fotos/{pl['frasco']}.webp"), None)
+    if not d:
+        return pl
+    pesos = lambda n: "$" + f"{n:,}".replace(",", ".")
+    return {**pl, "precio": " · ".join(f"{ml} ml {pesos(d[k])}" for ml, k in ((5, "p5"), (10, "p10")) if d.get(k))}
+
+
 def huella(placa_):
     # Incluye qué foto de frasco se usa: cuando llega la versión HD, la pieza se regenera sola
     texto = json.dumps(placa_, sort_keys=True, ensure_ascii=False)
@@ -242,6 +254,9 @@ def renderizar_semana(sem: Path, page):
         for n, pl in enumerate(pz["placas"], 1):
             nombre = f"{pz['id']}-{n}.jpg"
             pz["imagenes"].append(nombre)
+            if pz.get("estado") == "publicado" and (out / nombre).exists():
+                continue  # lo ya publicado queda como salió
+            pl = precio_vigente(pl)
             h = huella(pl)
             if huellas.get(nombre) == h and (out / nombre).exists():
                 continue

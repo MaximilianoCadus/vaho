@@ -41,6 +41,7 @@ jobs:
           pip install -q playwright
           python -m playwright install --with-deps chromium
           python scripts/pdf.py
+          python scripts/contenido.py   # las historias con precio usan siempre el vigente
 
       - name: Guardar cambios
         run: |
@@ -48,7 +49,7 @@ jobs:
           rm -rf .tmp
           git config user.name "vaho-bot"
           git config user.email "vaho-bot@users.noreply.github.com"
-          git add -A data fotos catalogo.pdf
+          git add -A data fotos catalogo.pdf contenido
           if git diff --cached --quiet; then
             echo "Nada para guardar."
           else
