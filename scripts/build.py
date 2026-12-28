@@ -112,10 +112,11 @@ def main():
     contenido = {"decants": decants, "botellas": botellas}
     huella = hashlib.sha256(json.dumps(contenido, sort_keys=True).encode()).hexdigest()
     anterior = json.loads(DATA.read_text(encoding="utf-8")) if DATA.exists() else {}
-    if anterior.get("huella") == huella:
+    ahora = datetime.now(timezone(timedelta(hours=-3)))
+    # La fecha del catálogo es la del día: si no cambió nada, se renueva una vez por día
+    if anterior.get("huella") == huella and anterior.get("actualizado") == ahora.strftime("%d/%m/%Y"):
         print("Sin cambios.")
         return
-    ahora = datetime.now(timezone(timedelta(hours=-3)))
     DATA.write_text(json.dumps({"huella": huella, "actualizado": ahora.strftime("%d/%m/%Y"), **contenido},
                                ensure_ascii=False, indent=1), encoding="utf-8")
     (RAIZ / ".cambios").write_text("1")
