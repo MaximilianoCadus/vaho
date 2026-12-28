@@ -285,7 +285,7 @@ def vista_previa(plan):
         filas += f"""<article><header><span class="dia">{DIAS[d.weekday()].capitalize()} {d.day}/{d.month} · {pz['hora']} h</span>
 <span class="tipo">{tipo} · {e(pz['id'])}</span><span class="est" style="color:{col};border-color:{col}">{est}</span></header>
 <div class="imgs">{imgs}</div>{cap}{nota}</article>"""
-    return f"""<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+    return f"""<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
 <title>VAHO · Semana del {e(plan['semana'])}</title><meta name="robots" content="noindex">
 <style>
 @font-face{{font-family:Montserrat;font-weight:300;src:url(../../assets/fonts/montserrat-latin-300-normal.woff2)}}
