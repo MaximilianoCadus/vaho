@@ -22,8 +22,8 @@ def get(url):
     except urllib.error.HTTPError as e:
         return "ERROR", e.read().decode()[:300].replace(TOKEN, "***")
 
-est, d = get(f"https://graph.facebook.com/{V}/me?metadata=1&fields=id,name")
-print("token", est, json.dumps({"tipo": d["metadata"].get("type"), "nombre": d.get("name")} if est == "OK" else d, ensure_ascii=False))
+est, d = get(f"https://graph.facebook.com/{V}/me?fields=id,name,metadata{{type}}")
+print("token", est, json.dumps(d, ensure_ascii=False)[:300])
 est, d = get(f"https://graph.facebook.com/{V}/{IG}/media?fields=id,media_type,timestamp&limit=1")
 print("ultimo_post", est, json.dumps(d, ensure_ascii=False)[:300])
 if est == "OK" and d.get("data"):
