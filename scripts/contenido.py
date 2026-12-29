@@ -284,7 +284,7 @@ def renderizar_semana(sem: Path, page):
     print(f"{sem.name}: {hechos} imágenes nuevas, {len(validos)} en total")
 
 
-ESTADOS = {"pendiente": ("Para aprobar", "#8E5C45"), "aprobado": ("Aprobado", "#3E6B4A"),
+ESTADOS = {"pendiente": ("Para aprobar", "#8E5C45"), "aprobado": ("Aprobado", "#3E6B4A"), "retenido": ("Retenida", "#A36A2A"),
            "publicado": ("Publicado", "#6B6862"), "error": ("Error", "#A33A2A"), "descartado": ("Descartado", "#9E9B95")}
 
 
@@ -295,7 +295,7 @@ def vista_previa(plan):
         est, col = ESTADOS.get(pz.get("estado", "pendiente"), ("?", "#000"))
         imgs = "".join(f'<img src="render/{i}" alt="" loading="lazy" class="{"h" if pz["tipo"] == "historia" else "p"}">' for i in pz["imagenes"])
         cap = f'<p class="cap">{e(pz.get("caption"))}</p>' if pz.get("caption") else ""
-        nota = f'<p class="nota">{e(pz.get("nota"))}</p>' if pz.get("nota") else ""
+        nota = "".join(f'<p class="nota">{e(pz.get(k))}</p>' for k in ("nota", "error") if pz.get(k))
         tipo = {"post": "Posteo", "carrusel": "Carrusel", "historia": "Historia"}.get(pz["tipo"], pz["tipo"])
         filas += f"""<article><header><span class="dia">{DIAS[d.weekday()].capitalize()} {d.day}/{d.month} · {pz['hora']} h</span>
 <span class="tipo">{tipo} · {e(pz['id'])}</span><span class="est" style="color:{col};border-color:{col}">{est}</span></header>

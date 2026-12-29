@@ -36,6 +36,12 @@ jobs:
           else
             python scripts/ig_publicar.py
           fi
+      - name: Métricas
+        continue-on-error: true   # si falla, no frena el guardado de lo publicado
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+        run: |
+          if [ -z "${{ inputs.probar_id }}" ]; then python scripts/ig_metricas.py; fi
       - name: Guardar estado
         run: |
           git config user.name "vaho-bot"
