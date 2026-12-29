@@ -14,14 +14,21 @@ for nombre, url in {
     except urllib.error.HTTPError as e:
         print(nombre, "ERROR", e.code, e.read().decode()[:300].replace(TOKEN, "***"))
 
-# Tipo de token, vencimiento y permisos (sin mostrar el token)
-from datetime import datetime, timezone
-try:
-    with urllib.request.urlopen(f"https://graph.facebook.com/{V}/debug_token?input_token={TOKEN}&access_token={TOKEN}", timeout=30) as r:
-        d = json.load(r)["data"]
-    fecha = lambda t: "nunca" if not t else datetime.fromtimestamp(t, timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
-    print("token OK", json.dumps({"tipo": d.get("type"), "valido": d.get("is_valid"), "app_id": d.get("app_id"),
-          "vence": fecha(d.get("expires_at")), "acceso_a_datos_vence": fecha(d.get("data_access_expires_at")),
-          "permisos": d.get("scopes")}, ensure_ascii=False))
-except urllib.error.HTTPError as e:
-    print("token ERROR", e.code, e.read().decode()[:300].replace(TOKEN, "***"))
+# Tipo de token y permiso de métricas (sin mostrar el token)
+def get(url):
+    try:
+        with urllib.request.urlopen(f"{url}&access_token={TOKEN}", timeout=30) as r:
+            return "OK", json.load(r)
+    except urllib.error.HTTPError as e:
+        return "ERROR", e.read().decode()[:300].replace(TOKEN, "***")
+
+est, d = get(f"https://graph.facebook.com/{V}/me?metadata=1&fields=id,name")
+print("token", est, json.dumps({"tipo": d["metadata"].get("type"), "nombre": d.get("name")} if est == "OK" else d, ensure_ascii=False))
+est, d = get(f"https://graph.facebook.com/{V}/{IG}/media?fields=id,media_type,timestamp&limit=1")
+print("ultimo_post", est, json.dumps(d, ensure_ascii=False)[:300])
+if est == "OK" and d.get("data"):
+    mid = d["data"][0]["id"]
+    est, d = get(f"https://graph.facebook.com/{V}/{mid}/insights?metric=reach,saved,shares,total_interactions,views")
+    print("metricas_post", est, json.dumps(d, ensure_ascii=False)[:400])
+est, d = get(f"https://graph.facebook.com/{V}/{IG}/stories?fields=id,timestamp")
+print("historias", est, json.dumps(d, ensure_ascii=False)[:300])
