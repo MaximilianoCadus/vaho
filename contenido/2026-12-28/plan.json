@@ -75,7 +75,7 @@
       "tipo": "historia",
       "fecha": "2026-12-29",
       "hora": "21:00",
-      "estado": "aprobado",
+      "estado": "publicado",
       "placas": [
         {
           "plantilla": "historia_foto",
@@ -84,7 +84,9 @@
           "titulo": "Así llega tu pedido",
           "texto": "Etiquetado a mano y en bolsa sellada."
         }
-      ]
+      ],
+      "ig_id": "18236400919330091",
+      "publicado_en": "2026-12-29T21:00-03:00"
     },
     {
       "id": "h3",
