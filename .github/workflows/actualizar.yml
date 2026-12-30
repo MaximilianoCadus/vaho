@@ -33,7 +33,7 @@ jobs:
 
       - name: Leer la planilla y procesar fotos
         run: |
-          pip install -q pillow
+          pip install -q pillow numpy scipy
           python scripts/build.py
 
       - name: Generar fichas y PDF si hubo cambios

@@ -79,7 +79,7 @@ def mejor_calidad(url):
 
 
 def descargar(url, destino):
-    url = link_directo(url)
+    url = link_directo(url.split("#")[0])
     for intento in dict.fromkeys([mejor_calidad(url), url]):  # primero la grande; si falla, la original
         try:
             req = urllib.request.Request(intento, headers={"User-Agent": "Mozilla/5.0 (VAHO catalogo)"})
@@ -104,7 +104,11 @@ def procesar_fotos(decants):
             try:
                 crudo = tmp / f"{s}.img"
                 descargar(link, crudo)
-                normalizar(crudo, s, FOTOS, solo_webp=True)
+                # Opcional al final del link: #recorte=x0,y0,x1,y1 (en %), si la foto trae algo más que el frasco
+                m = re.search(r"#recorte=([\d.,]+)$", link)
+                recorte = tuple(float(v) for v in m.group(1).split(",")) if m else None
+                normalizar(crudo, s, FOTOS, solo_webp=True, recorte=recorte,
+                           reflejo="notinoimg.com" in link and not recorte)
                 origen[s] = link
                 print(f"Foto actualizada: {s}")
             except Exception as e:  # una foto rota no frena el resto
