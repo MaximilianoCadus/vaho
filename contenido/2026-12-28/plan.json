@@ -88,15 +88,15 @@
       "ig_id": "18236400919330091",
       "publicado_en": "2026-12-29T21:00-03:00",
       "metricas": {
-        "views": 127,
-        "reach": 104,
+        "views": 131,
+        "reach": 105,
         "replies": 0,
         "shares": 0,
-        "total_interactions": 0,
+        "total_interactions": 5,
         "follows": 0,
         "profile_visits": 0
       },
-      "metricas_en": "2026-12-30T12:30-03:00"
+      "metricas_en": "2026-12-30T13:30-03:00"
     },
     {
       "id": "h3",
@@ -125,7 +125,17 @@
         }
       ],
       "ig_id": "18127603456941283",
-      "publicado_en": "2026-12-30T13:00-03:00"
+      "publicado_en": "2026-12-30T13:00-03:00",
+      "metricas": {
+        "views": 30,
+        "reach": 10,
+        "replies": 0,
+        "shares": 0,
+        "total_interactions": 1,
+        "follows": 0,
+        "profile_visits": 0
+      },
+      "metricas_en": "2026-12-30T13:30-03:00"
     },
     {
       "id": "h4",
