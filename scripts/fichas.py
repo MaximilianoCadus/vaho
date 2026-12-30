@@ -12,6 +12,8 @@ from pathlib import Path
 
 from playwright.sync_api import sync_playwright
 
+from marcas import PAGINAS as MARCAS
+
 RAIZ = Path(__file__).resolve().parent.parent
 CONFIG = json.loads((RAIZ / "config.json").read_text(encoding="utf-8"))
 SITIO = CONFIG["pages_url"]
@@ -159,7 +161,7 @@ def main():
         carpeta = PAGINAS / d["slug"]
         carpeta.mkdir(exist_ok=True)
         (carpeta / "index.html").write_text(pagina(base, d), encoding="utf-8")
-    urls = [f"{SITIO}/"] + [f"{SITIO}/decants/{d['slug']}/" for d in decants]
+    urls = [f"{SITIO}/"] + [SITIO + ruta for ruta in MARCAS] + [f"{SITIO}/decants/{d['slug']}/" for d in decants]
     (RAIZ / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         + "".join(f"  <url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n", encoding="utf-8")

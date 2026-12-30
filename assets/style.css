@@ -183,6 +183,19 @@ details[open] > summary::after { content: "−"; }
 .item .valor { white-space: nowrap; }
 .vacio { color: var(--gris-texto); margin-bottom: 20px; }
 
+/* Páginas por marca */
+.cabeza-marca { padding: 7vh 6vw 6vh; }
+.cabeza-marca h1 { font-size: clamp(1.6rem, 5vw, 2.6rem); letter-spacing: .1em; margin: 14px 0 16px; text-wrap: balance; }
+.cabeza-marca p { max-width: 64ch; }
+.migas { font-size: .9rem; color: var(--gris-texto); }
+.migas a { text-underline-offset: 3px; }
+.genero + .genero { margin-top: 34px; }
+.genero h3 { font-size: .92rem; font-weight: 400; letter-spacing: .08em; border-bottom: 1px solid var(--linea); padding-bottom: 10px; margin-bottom: 8px; }
+.genero .cuantos { font-family: var(--texto); font-size: .85rem; letter-spacing: 0; color: var(--gris-texto); margin-left: 6px; }
+.lista .item { break-inside: avoid; }
+.grupo > .enlace { display: inline-block; }
+.bloque .boton + .boton { margin-left: 12px; }
+
 /* Cómo comprar y preguntas */
 .pasos { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 26px; }
 .pasos li { display: grid; gap: 6px; align-content: start; }
@@ -194,6 +207,8 @@ details[open] > summary::after { content: "−"; }
 
 footer { text-align: center; padding: 7vh 6vw 6vh; border-top: 1px solid var(--linea); display: grid; gap: 6px; }
 footer img { width: 110px; height: auto; margin: 0 auto 10px; }
+.marcas-pie { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 20px; margin-bottom: 8px; }
+.marcas-pie a { padding: 8px 0; font-size: .92rem; text-underline-offset: 3px; }
 footer .actualizado { color: var(--gris-texto); font-size: .85rem; }
 
 /* Barra del pedido */
@@ -271,7 +286,7 @@ legend { margin-bottom: 8px; }
 .fila-perfume:hover strong { text-decoration: underline; text-underline-offset: 3px; }
 
 @media (max-width: 640px) {
-  .barra, .portada, .explica, .bloque { padding-left: 18px; padding-right: 18px; }
+  .barra, .portada, .explica, .bloque, .cabeza-marca { padding-left: 18px; padding-right: 18px; }
   .barra-pedido { padding-left: 18px; padding-right: 18px; gap: 12px; }
   .barra nav { gap: 16px; }
   .portada { padding-top: 10vh; padding-bottom: 8vh; }
@@ -292,6 +307,7 @@ legend { margin-bottom: 8px; }
   .filtros-botellas input { grid-column: 1 / -1; }
   .lista { columns: 1; }
   .faq p { padding-right: 0; }
+  .bloque .boton + .boton { margin: 12px 0 0; }
 }
 
 /* Versión PDF */
@@ -299,7 +315,7 @@ legend { margin-bottom: 8px; }
 @media print {
   body { background: var(--hueso); font-size: 10.5pt; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   body.con-pedido { padding-bottom: 0; }
-  .barra, .guia-fila, .filtros, .filtros-botellas, .boton, .barra-pedido, dialog, .enlace, #sin-resultados, .contador i, .cuantos, details > summary::after { display: none !important; }
+  .barra, .marcas-pie, .guia-fila, .filtros, .filtros-botellas, .boton, .barra-pedido, dialog, .enlace, #sin-resultados, .contador i, .cuantos, details > summary::after { display: none !important; }
   .solo-pdf { display: block; margin-top: 8mm; font-size: 13pt; }
   .portada { padding: 40mm 0 20mm; }
   .explica { padding: 0 0 10mm; }

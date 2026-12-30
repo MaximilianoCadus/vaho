@@ -22,7 +22,8 @@ const ENTREGAS = ["Retiro en Rosario", "Cadetería en Rosario", "Correo al resto
 const PAGOS = ["Efectivo", "Transferencia", "Tarjeta"];
 const MARCAS_A_LA_VISTA = 12;
 
-const tituloInicial = "VAHO | Decants y perfumes en Rosario";
+const RUTA_MARCA = document.body.dataset.ruta; // solo en las páginas por marca
+const tituloInicial = RUTA_MARCA ? document.title : "VAHO | Decants y perfumes en Rosario";
 const estado = { genero: "", perfil: "", todasLasMarcas: false, pdf: false };
 let config = {};
 let datos = { decants: [], botellas: [] };
@@ -394,6 +395,8 @@ const fichaDeLaRuta = () => {
   return slug && datos.decants.find((d) => d.slug === slug);
 };
 function seguirRuta() {
+  // Al volver a la página de una marca después de recargar una ficha, hay que cargarla de nuevo
+  if (/^\/(marcas|perfumes-arabes)\//.test(location.pathname) && location.pathname !== RUTA_MARCA) return location.reload();
   const d = fichaDeLaRuta();
   if (d) pintarFicha(d);
   else if ($("ficha").open) $("ficha").close();
@@ -550,7 +553,24 @@ function pintarBotellas() {
   $("wa-buscar").href = linkWhatsApp(`Hola! Busco este perfume: ${$("buscar").value.trim()}`);
 }
 
-function conectar() {
+// Páginas por marca: los precios ya vienen escritos (así los lee Google) y acá se convierten en botones del pedido.
+function activarMarca() {
+  document.querySelectorAll("[data-decant]").forEach((n) => {
+    const d = datos.decants.find((x) => x.slug === n.dataset.decant);
+    if (d) n.replaceWith(tarjeta(d));
+  });
+  const activar = (caja) => caja.querySelectorAll("[data-botella]").forEach((n) => {
+    const clave = `b|${n.dataset.botella}`;
+    if (productos.has(clave)) n.lastElementChild.replaceWith(contador(clave, "", productos.get(clave).precio));
+  });
+  document.querySelectorAll(".genero").forEach(activar);
+  document.querySelectorAll("details.grupo").forEach((g) => {
+    if (g.open) activar(g);
+    else g.addEventListener("toggle", () => activar(g), { once: true });
+  });
+}
+
+function conectarCatalogo() {
   document.querySelectorAll(".chips").forEach((grupo) => {
     grupo.addEventListener("click", (e) => {
       const b = e.target.closest("button");
@@ -569,6 +589,9 @@ function conectar() {
     pintarBotellas();
     $("lista-botellas").querySelector("summary").focus({ preventScroll: true });
   });
+}
+
+function conectar() {
   document.querySelectorAll("dialog").forEach((dialogo) => {
     dialogo.querySelector("[data-cerrar]").addEventListener("click", () => dialogo.close());
     dialogo.addEventListener("click", (e) => { if (e.target === dialogo) dialogo.close(); });
@@ -613,16 +636,22 @@ async function iniciar() {
   config = c;
   datos = d;
   $("fecha").textContent = d.actualizado;
-  $("wa-general").href = linkWhatsApp("Hola! Quiero hacer una consulta.");
+  $("wa-general").href = linkWhatsApp($("wa-general").dataset.mensaje || "Hola! Quiero hacer una consulta.");
   cargarProductos();
   leerPedido();
   conectar();
-  pintarSets();
   armarOpciones("op-entrega", "entrega", ENTREGAS);
   armarOpciones("op-pago", "pago", PAGOS);
-  pintarDecants();
-  pintarBotellas();
+  if (RUTA_MARCA) activarMarca();
+  else {
+    conectarCatalogo();
+    pintarSets();
+    pintarDecants();
+    pintarBotellas();
+  }
   refrescar();
+  // Si se llega desde otra página a una sección, se acomoda ahora que el catálogo ya está armado
+  if (/^#(decants|botellas|preguntas)$/.test(location.hash)) $(location.hash.slice(1))?.scrollIntoView({ behavior: "instant" });
   seguirRuta();
   guiaDesdeLink();
   document.body.dataset.listo = "1"; // señal para generar el PDF
