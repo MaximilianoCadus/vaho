@@ -17,6 +17,8 @@ Catálogo de decants y botellas de VAHO, publicado con GitHub Pages.
 - `index.html`, `assets/`: la página.
 - `config.json`: link de la planilla publicada, WhatsApp, Instagram y descuentos de los sets (`sets`: desde cuántos decants y qué porcentaje).
 - `assets/compartir.jpg`: imagen que aparece al compartir el link.
+- `decants/<perfume>/`: página de cada decant, generada por `scripts/fichas.py` a partir de `index.html` (no editar a mano). La imagen para compartir está en `assets/compartir/`.
+- `https://vaho.com.ar/#elegir`: abre directo la guía "¿No sabés cuál elegir?".
 - `data/catalogo.json`: datos generados (no editar a mano).
 - `fotos/`: fotos normalizadas de los decants. `fotos/origen.json` guarda de qué link salió cada una.
 - `catalogo.pdf`: versión PDF, generada desde la misma página.

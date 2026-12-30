@@ -11,6 +11,7 @@ on:
       - "config.json"
       - "scripts/build.py"
       - "scripts/pdf.py"
+      - "scripts/fichas.py"
 
 permissions:
   contents: write
@@ -35,11 +36,12 @@ jobs:
           pip install -q pillow
           python scripts/build.py
 
-      - name: Generar PDF si hubo cambios
+      - name: Generar fichas y PDF si hubo cambios
         if: hashFiles('.cambios') != '' || github.event_name == 'push' || github.event_name == 'workflow_dispatch'
         run: |
           pip install -q playwright
           python -m playwright install --with-deps chromium
+          python scripts/fichas.py
           python scripts/pdf.py
           python scripts/contenido.py   # las historias con precio usan siempre el vigente
 
@@ -49,7 +51,7 @@ jobs:
           rm -rf .tmp
           git config user.name "vaho-bot"
           git config user.email "vaho-bot@users.noreply.github.com"
-          git add -A data fotos catalogo.pdf contenido
+          git add -A data fotos catalogo.pdf contenido decants assets/compartir sitemap.xml
           if git diff --cached --quiet; then
             echo "Nada para guardar."
           else

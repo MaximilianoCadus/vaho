@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>King EDP, Bharara | VAHO</title>
+  <meta name="description" content="Frutal, dulce, vainilla. Decants de 5 y 10 ml en Rosario.">
+  <link rel="canonical" href="https://vaho.com.ar/decants/bharara-king-edp/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://vaho.com.ar/decants/bharara-king-edp/">
+  <meta property="og:site_name" content="VAHO">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:title" content="King EDP, Bharara | VAHO">
+  <meta property="og:description" content="Frutal, dulce, vainilla. Decants de 5 y 10 ml en Rosario.">
+  <meta property="og:image" content="https://vaho.com.ar/assets/compartir/bharara-king-edp.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Decant de Bharara King EDP">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#F2F0EB">
+  <link rel="icon" href="/assets/icono.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/icono-192.png" sizes="192x192" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/icono-180.png">
+  <link rel="manifest" href="/assets/sitio.webmanifest">
+  <link rel="preload" href="/assets/fonts/montserrat-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/style.css?v=5">
+</head>
+<body>
+  <header class="barra">
+    <a class="logo" href="#inicio" aria-label="VAHO, ir al inicio"><img src="/assets/logo.svg" alt="VAHO" width="98" height="20"></a>
+    <nav>
+      <a href="#decants">Decants</a>
+      <a href="#botellas">Botellas</a>
+      <a href="#preguntas">Preguntas</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio" class="portada">
+      <h1><img src="/assets/logo.svg" alt="VAHO" width="668" height="136"></h1>
+      <p class="lema">Tu firma invisible.</p>
+      <p class="bajada">Decants y perfumes originales. Rosario, Argentina.</p>
+      <div class="acciones">
+        <a class="boton" href="#decants">Ver decants</a>
+        <button class="boton lleno" type="button" data-abrir-guia>Ayudame a elegir</button>
+      </div>
+      <p class="solo-pdf">Armá tu pedido en <a href="https://vaho.com.ar">vaho.com.ar</a></p>
+    </section>
+
+    <section class="explica">
+      <h2>¿Qué es un decant?</h2>
+      <p>Es una fracción del perfume original, extraída directamente de la botella a un atomizador de vidrio portátil. Sin mezclas, sin alteraciones: la fragancia genuina, en el formato que necesitás.</p>
+      <div class="formatos">
+        <div><strong>5 ml</strong><span>~80 atomizaciones</span><small>Ideal para probar o llevar de viaje</small></div>
+        <div><strong>10 ml</strong><span>~160 atomizaciones</span><small>Ideal para sumar un aroma a la colección</small></div>
+      </div>
+    </section>
+
+    <section id="decants" class="bloque">
+      <div class="titulo">
+        <h2>Decants</h2>
+        <p>Stock inmediato</p>
+      </div>
+      <aside class="set">
+        <div>
+          <h3>Armá tu set</h3>
+          <p>Combiná los perfumes que quieras, de 5 o 10 ml. El descuento se aplica solo en tu pedido.</p>
+        </div>
+        <ul id="escalas"></ul>
+      </aside>
+      <button class="guia-fila" type="button" data-abrir-guia>
+        <span><b>¿No sabés cuál elegir?</b> Tres preguntas y te sugerimos tres decants.</span>
+        <span class="ir">Empezar</span>
+      </button>
+      <div class="filtros" role="group" aria-label="Filtrar decants">
+        <div class="chips" data-filtro="genero">
+          <button class="activo" data-valor="" aria-pressed="true">Todos</button>
+          <button data-valor="Masculino" aria-pressed="false">Masculino</button>
+          <button data-valor="Femenino" aria-pressed="false">Femenino</button>
+          <button data-valor="Unisex" aria-pressed="false">Unisex</button>
+        </div>
+        <div class="chips" data-filtro="perfil">
+          <button class="activo" data-valor="" aria-pressed="true">Todos</button>
+          <button data-valor="fresco" aria-pressed="false">Fresco</button>
+          <button data-valor="dulce" aria-pressed="false">Dulce</button>
+          <button data-valor="amaderado" aria-pressed="false">Amaderado</button>
+          <button data-valor="frutal" aria-pressed="false">Frutal</button>
+        </div>
+      </div>
+      <div id="grilla-decants" class="grilla"></div>
+    </section>
+
+    <section id="botellas" class="bloque">
+      <div class="titulo">
+        <h2>Botellas</h2>
+        <p>Por encargue</p>
+      </div>
+      <p class="intro">Llegan en 2 a 3 días hábiles. Se encargan con una seña del 50%, que congela el precio.</p>
+      <div class="filtros-botellas">
+        <input id="buscar" type="search" placeholder="Buscar perfume o marca" aria-label="Buscar perfume o marca">
+        <select id="f-genero" aria-label="Género">
+          <option value="">Género: todos</option>
+          <option>Masculino</option><option>Femenino</option><option>Unisex</option>
+        </select>
+        <select id="f-segmento" aria-label="Segmento">
+          <option value="">Segmento: todos</option>
+          <option>Árabe</option><option>Diseñador</option><option>Nicho</option>
+        </select>
+      </div>
+      <p id="sin-resultados" class="vacio" hidden>No encontramos ese perfume. <a id="wa-buscar" href="#" target="_blank" rel="noopener">Escribinos</a> y lo buscamos con nuestros importadores.</p>
+      <div id="lista-botellas" class="lista"></div>
+      <button id="ver-marcas" class="boton" type="button" hidden></button>
+    </section>
+
+    <section id="comprar" class="bloque comprar">
+      <div class="titulo"><h2>Cómo comprar</h2></div>
+      <ol class="pasos">
+        <li><span>01</span>Sumá a tu pedido los decants o las botellas que quieras. Si no está en la lista, consultanos: tenemos acceso a un amplio stock de importadores.</li>
+        <li><span>02</span>Envialo por WhatsApp. Coordinamos el pago y la entrega. Para botellas por encargue se abona una seña del 50%, que congela el precio.</li>
+        <li><span>03</span>Los decants están en stock. Las botellas llegan en 2 a 3 días hábiles: cuando ingresan, abonás el saldo y despachamos tu pedido.</li>
+      </ol>
+    </section>
+
+    <section id="preguntas" class="bloque preguntas">
+      <div class="titulo"><h2>Preguntas frecuentes</h2></div>
+      <div class="faq">
+        <details>
+          <summary>¿Los perfumes son originales?</summary>
+          <p>Sí. Los decants salen de la botella original y las botellas por encargue se entregan cerradas.</p>
+        </details>
+        <details>
+          <summary>¿Cómo se hace un decant?</summary>
+          <p>Pasamos el perfume directamente de la botella original a un atomizador de vidrio de 5 o 10 ml, con spray y tapa metalizados. No se mezcla ni se diluye.</p>
+        </details>
+        <details>
+          <summary>¿Qué descuento tienen los sets?</summary>
+          <p id="faq-sets"></p>
+        </details>
+        <details>
+          <summary>¿Cómo puedo pagar?</summary>
+          <p>En efectivo, por transferencia o con tarjeta.</p>
+        </details>
+        <details>
+          <summary>¿Hacen envíos?</summary>
+          <p>Sí. En Rosario enviamos por cadetería y al resto del país por correo. El costo depende de la zona y te lo pasamos antes de confirmar.</p>
+        </details>
+        <details>
+          <summary>¿Puedo retirar mi pedido?</summary>
+          <p>Sí, en Rosario, coordinando antes día y horario. Te pasamos la dirección al confirmar la compra.</p>
+        </details>
+        <details>
+          <summary>¿Cuánto tarda?</summary>
+          <p>Los decants publicados están en stock. Las botellas por encargue llegan en 2 a 3 días hábiles.</p>
+        </details>
+        <details>
+          <summary>¿Los precios pueden cambiar?</summary>
+          <p>Sí, según la cotización del dólar. En las botellas, la seña del 50% congela el precio.</p>
+        </details>
+      </div>
+      <a id="wa-general" class="boton" href="#" target="_blank" rel="noopener">Escribinos por WhatsApp</a>
+    </section>
+  </main>
+
+  <footer>
+    <img src="/assets/logo.svg" alt="VAHO" width="118" height="24">
+    <p>Rosario, Argentina · <a id="ig" href="https://instagram.com/vaho.ar" target="_blank" rel="noopener">@vaho.ar</a></p>
+    <p class="actualizado">Precios vigentes al <span id="fecha"></span></p>
+  </footer>
+
+  <button id="barra-pedido" class="barra-pedido" type="button" aria-haspopup="dialog" hidden>
+    <span class="resumen"><b id="bp-cantidad"></b><small id="bp-aviso"></small></span>
+    <span class="total" id="bp-total"></span>
+    <span class="ver">Ver pedido</span>
+  </button>
+  <p id="anuncio" class="solo-lector" aria-live="polite"></p>
+
+  <dialog id="ficha" aria-labelledby="ficha-nombre">
+    <div class="cabeza">
+      <button id="compartir" class="compartir" type="button">Compartir</button>
+      <button class="cruz" type="button" data-cerrar aria-label="Cerrar">×</button>
+    </div>
+    <div class="cuerpo" id="ficha-cuerpo"></div>
+    <div class="pie" data-pie-pedido hidden><button class="enviar" type="button" data-ver-pedido></button></div>
+  </dialog>
+
+  <dialog id="guia" aria-labelledby="guia-titulo">
+    <div class="cabeza">
+      <button id="guia-volver" class="compartir" type="button">Volver</button>
+      <button class="cruz" type="button" data-cerrar aria-label="Cerrar">×</button>
+    </div>
+    <div class="cuerpo" id="guia-cuerpo"></div>
+  </dialog>
+
+  <dialog id="pedido" aria-labelledby="pedido-titulo">
+    <div class="cabeza">
+      <h2 id="pedido-titulo">Tu pedido</h2>
+      <button class="cruz" type="button" data-cerrar aria-label="Cerrar">×</button>
+    </div>
+    <div class="cuerpo">
+      <div id="lineas"></div>
+      <p id="empujon" class="empujon" hidden></p>
+      <dl id="cuentas" class="cuentas"></dl>
+      <fieldset>
+        <legend>¿Cómo lo recibís?</legend>
+        <div class="opciones" id="op-entrega"></div>
+      </fieldset>
+      <fieldset>
+        <legend>¿Cómo pagás?</legend>
+        <div class="opciones" id="op-pago"></div>
+      </fieldset>
+      <button id="vaciar" class="enlace" type="button">Vaciar pedido</button>
+    </div>
+    <div class="pie">
+      <a id="enviar" class="enviar" href="#" target="_blank" rel="noopener">Enviar por WhatsApp</a>
+      <small>Todavía no pagás nada: confirmamos todo por chat, incluido el envío.</small>
+    </div>
+  </dialog>
+
+  <script src="/assets/app.js?v=5" defer></script>
+</body>
+</html>

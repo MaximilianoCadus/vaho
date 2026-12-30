@@ -1,2 +1,3 @@
 User-agent: *
 Disallow: /contenido/
+Sitemap: https://vaho.com.ar/sitemap.xml

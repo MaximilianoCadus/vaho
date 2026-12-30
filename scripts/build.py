@@ -109,6 +109,7 @@ def procesar_fotos(decants):
                 print(f"Foto actualizada: {s}")
             except Exception as e:  # una foto rota no frena el resto
                 print(f"No se pudo procesar la foto de {s}: {e}")
+        d["slug"] = s
         d["foto"] = f"fotos/{s}.webp" if archivo.exists() else ""
     MANIFIESTO.write_text(json.dumps(origen, indent=1, ensure_ascii=False))
 

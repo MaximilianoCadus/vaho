@@ -10,7 +10,8 @@
    "stock": true,
    "p5": 16000,
    "p10": 31000,
-   "foto": "fotos/jean-paul-gaultier-le-male-elixir.webp"
+   "foto": "fotos/jean-paul-gaultier-le-male-elixir.webp",
+   "slug": "jean-paul-gaultier-le-male-elixir"
   },
   {
    "marca": "Azzaro",
@@ -20,7 +21,8 @@
    "stock": true,
    "p5": 14500,
    "p10": 27500,
-   "foto": "fotos/azzaro-the-most-wanted-edp-intense.webp"
+   "foto": "fotos/azzaro-the-most-wanted-edp-intense.webp",
+   "slug": "azzaro-the-most-wanted-edp-intense"
   },
   {
    "marca": "Armaf",
@@ -30,7 +32,8 @@
    "stock": true,
    "p5": 7000,
    "p10": 12500,
-   "foto": "fotos/armaf-cdn-urban-man-elixir.webp"
+   "foto": "fotos/armaf-cdn-urban-man-elixir.webp",
+   "slug": "armaf-cdn-urban-man-elixir"
   },
   {
    "marca": "Armaf",
@@ -40,7 +43,8 @@
    "stock": true,
    "p5": 7000,
    "p10": 12500,
-   "foto": "fotos/armaf-club-de-nuit-sillage.webp"
+   "foto": "fotos/armaf-club-de-nuit-sillage.webp",
+   "slug": "armaf-club-de-nuit-sillage"
   },
   {
    "marca": "Armaf",
@@ -50,7 +54,8 @@
    "stock": true,
    "p5": 7000,
    "p10": 12500,
-   "foto": "fotos/armaf-odyssey-homme-white.webp"
+   "foto": "fotos/armaf-odyssey-homme-white.webp",
+   "slug": "armaf-odyssey-homme-white"
   },
   {
    "marca": "Armaf",
@@ -60,7 +65,8 @@
    "stock": false,
    "p5": 6000,
    "p10": 11000,
-   "foto": "fotos/armaf-odyssey-mega.webp"
+   "foto": "fotos/armaf-odyssey-mega.webp",
+   "slug": "armaf-odyssey-mega"
   },
   {
    "marca": "Armaf",
@@ -70,7 +76,8 @@
    "stock": true,
    "p5": 7000,
    "p10": 12500,
-   "foto": "fotos/armaf-odyssey-aqua.webp"
+   "foto": "fotos/armaf-odyssey-aqua.webp",
+   "slug": "armaf-odyssey-aqua"
   },
   {
    "marca": "Armaf",
@@ -80,7 +87,8 @@
    "stock": true,
    "p5": 8000,
    "p10": 15000,
-   "foto": "fotos/armaf-dunescape.webp"
+   "foto": "fotos/armaf-dunescape.webp",
+   "slug": "armaf-dunescape"
   },
   {
    "marca": "Lattafa",
@@ -90,7 +98,8 @@
    "stock": true,
    "p5": 7000,
    "p10": 12500,
-   "foto": "fotos/lattafa-asad-bourbon.webp"
+   "foto": "fotos/lattafa-asad-bourbon.webp",
+   "slug": "lattafa-asad-bourbon"
   },
   {
    "marca": "Lattafa",
@@ -100,7 +109,8 @@
    "stock": true,
    "p5": 6000,
    "p10": 10500,
-   "foto": "fotos/lattafa-honor-glory.webp"
+   "foto": "fotos/lattafa-honor-glory.webp",
+   "slug": "lattafa-honor-glory"
   },
   {
    "marca": "Lattafa",
@@ -110,7 +120,8 @@
    "stock": true,
    "p5": 5000,
    "p10": 8500,
-   "foto": "fotos/lattafa-ameer-al-oudh.webp"
+   "foto": "fotos/lattafa-ameer-al-oudh.webp",
+   "slug": "lattafa-ameer-al-oudh"
   },
   {
    "marca": "Lattafa",
@@ -120,7 +131,8 @@
    "stock": true,
    "p5": 7000,
    "p10": 12500,
-   "foto": "fotos/lattafa-art-of-universe.webp"
+   "foto": "fotos/lattafa-art-of-universe.webp",
+   "slug": "lattafa-art-of-universe"
   },
   {
    "marca": "Maison Alhambra",
@@ -130,7 +142,8 @@
    "stock": true,
    "p5": 6000,
    "p10": 10500,
-   "foto": "fotos/maison-alhambra-sceptre-malachite.webp"
+   "foto": "fotos/maison-alhambra-sceptre-malachite.webp",
+   "slug": "maison-alhambra-sceptre-malachite"
   },
   {
    "marca": "Bharara",
@@ -140,7 +153,8 @@
    "stock": true,
    "p5": 9000,
    "p10": 17000,
-   "foto": "fotos/bharara-king-edp.webp"
+   "foto": "fotos/bharara-king-edp.webp",
+   "slug": "bharara-king-edp"
   },
   {
    "marca": "Bharara",
@@ -150,7 +164,8 @@
    "stock": true,
    "p5": 7500,
    "p10": 13000,
-   "foto": "fotos/bharara-rome-extradose.webp"
+   "foto": "fotos/bharara-rome-extradose.webp",
+   "slug": "bharara-rome-extradose"
   },
   {
    "marca": "Afnan",
@@ -160,7 +175,8 @@
    "stock": true,
    "p5": 9000,
    "p10": 17000,
-   "foto": "fotos/afnan-9pm-night-out.webp"
+   "foto": "fotos/afnan-9pm-night-out.webp",
+   "slug": "afnan-9pm-night-out"
   },
   {
    "marca": "Rayhaan",
@@ -170,7 +186,8 @@
    "stock": true,
    "p5": 6000,
    "p10": 11000,
-   "foto": "fotos/rayhaan-aquatica.webp"
+   "foto": "fotos/rayhaan-aquatica.webp",
+   "slug": "rayhaan-aquatica"
   },
   {
    "marca": "Rayhaan",
@@ -180,7 +197,8 @@
    "stock": true,
    "p5": 6000,
    "p10": 11000,
-   "foto": "fotos/rayhaan-tropical-vibe.webp"
+   "foto": "fotos/rayhaan-tropical-vibe.webp",
+   "slug": "rayhaan-tropical-vibe"
   },
   {
    "marca": "Rayhaan",
@@ -190,7 +208,8 @@
    "stock": false,
    "p5": 7500,
    "p10": 13000,
-   "foto": "fotos/rayhaan-italia.webp"
+   "foto": "fotos/rayhaan-italia.webp",
+   "slug": "rayhaan-italia"
   },
   {
    "marca": "Al Haramain",
@@ -200,7 +219,8 @@
    "stock": true,
    "p5": 9000,
    "p10": 16500,
-   "foto": "fotos/al-haramain-dubai-night.webp"
+   "foto": "fotos/al-haramain-dubai-night.webp",
+   "slug": "al-haramain-dubai-night"
   },
   {
    "marca": "Dumont",
@@ -210,7 +230,8 @@
    "stock": true,
    "p5": 7000,
    "p10": 12500,
-   "foto": "fotos/dumont-nitro-red.webp"
+   "foto": "fotos/dumont-nitro-red.webp",
+   "slug": "dumont-nitro-red"
   },
   {
    "marca": "French Avenue",
@@ -220,7 +241,8 @@
    "stock": true,
    "p5": 7500,
    "p10": 14000,
-   "foto": "fotos/french-avenue-atlantis-extrait.webp"
+   "foto": "fotos/french-avenue-atlantis-extrait.webp",
+   "slug": "french-avenue-atlantis-extrait"
   },
   {
    "marca": "French Avenue",
@@ -230,7 +252,8 @@
    "stock": true,
    "p5": 7000,
    "p10": 12500,
-   "foto": "fotos/french-avenue-liquid-brun-limited-edition.webp"
+   "foto": "fotos/french-avenue-liquid-brun-limited-edition.webp",
+   "slug": "french-avenue-liquid-brun-limited-edition"
   },
   {
    "marca": "Rasasi",
@@ -240,7 +263,8 @@
    "stock": true,
    "p5": 7000,
    "p10": 12500,
-   "foto": "fotos/rasasi-hawas-kobra.webp"
+   "foto": "fotos/rasasi-hawas-kobra.webp",
+   "slug": "rasasi-hawas-kobra"
   },
   {
    "marca": "Rasasi",
@@ -250,7 +274,8 @@
    "stock": true,
    "p5": 8000,
    "p10": 14500,
-   "foto": "fotos/rasasi-hawas-verde.webp"
+   "foto": "fotos/rasasi-hawas-verde.webp",
+   "slug": "rasasi-hawas-verde"
   },
   {
    "marca": "Armani",
@@ -260,7 +285,8 @@
    "stock": true,
    "p5": 13500,
    "p10": 26000,
-   "foto": "fotos/armani-acqua-di-gio-profondo-edp.webp"
+   "foto": "fotos/armani-acqua-di-gio-profondo-edp.webp",
+   "slug": "armani-acqua-di-gio-profondo-edp"
   },
   {
    "marca": "Maison Alhambra",
@@ -270,7 +296,8 @@
    "stock": true,
    "p5": 6000,
    "p10": 11000,
-   "foto": "fotos/maison-alhambra-jean-lowe-summer-vibes.webp"
+   "foto": "fotos/maison-alhambra-jean-lowe-summer-vibes.webp",
+   "slug": "maison-alhambra-jean-lowe-summer-vibes"
   },
   {
    "marca": "Rasasi",
@@ -280,7 +307,8 @@
    "stock": true,
    "p5": 6500,
    "p10": 11500,
-   "foto": "fotos/rasasi-hawas-tropical.webp"
+   "foto": "fotos/rasasi-hawas-tropical.webp",
+   "slug": "rasasi-hawas-tropical"
   },
   {
    "marca": "Armaf",
@@ -290,7 +318,8 @@
    "stock": true,
    "p5": 5500,
    "p10": 10000,
-   "foto": "fotos/armaf-fragaby-2.webp"
+   "foto": "fotos/armaf-fragaby-2.webp",
+   "slug": "armaf-fragaby-2"
   },
   {
    "marca": "Maison Alhambra",
@@ -300,7 +329,8 @@
    "stock": true,
    "p5": 5500,
    "p10": 10000,
-   "foto": "fotos/maison-alhambra-your-touch-fearless.webp"
+   "foto": "fotos/maison-alhambra-your-touch-fearless.webp",
+   "slug": "maison-alhambra-your-touch-fearless"
   }
  ],
  "botellas": [
