@@ -1,5 +1,5 @@
 {
- "huella": "344dee6f7337de55e95087d9597d54b64fbd2b60dd49e793dced9e7bbc19b612",
+ "huella": "7eb50385992427a2dbead94ae7e4e9cbcf5bbdd49fdf5644623383238aac4492",
  "actualizado": "30/12/2026",
  "decants": [
   {
@@ -20,7 +20,7 @@
    "genero": "Masculino",
    "stock": true,
    "p5": 14500,
-   "p10": 27500,
+   "p10": 27000,
    "slug": "azzaro-the-most-wanted-edp-intense",
    "foto": "fotos/azzaro-the-most-wanted-edp-intense.webp"
   },
@@ -86,7 +86,7 @@
    "genero": "Unisex",
    "stock": true,
    "p5": 8000,
-   "p10": 15000,
+   "p10": 14500,
    "slug": "armaf-dunescape",
    "foto": "fotos/armaf-dunescape.webp"
   },
@@ -162,7 +162,7 @@
    "notas": "Lavanda, amaderado, herbal",
    "genero": "Masculino",
    "stock": true,
-   "p5": 7500,
+   "p5": 7000,
    "p10": 13000,
    "slug": "bharara-rome-extradose",
    "foto": "fotos/bharara-rome-extradose.webp"
@@ -206,7 +206,7 @@
    "notas": "Vainilla, dulce, cremoso",
    "genero": "Masculino",
    "stock": false,
-   "p5": 7500,
+   "p5": 7000,
    "p10": 13000,
    "slug": "rayhaan-italia",
    "foto": "fotos/rayhaan-italia.webp"
@@ -218,7 +218,7 @@
    "genero": "Unisex",
    "stock": true,
    "p5": 9000,
-   "p10": 16500,
+   "p10": 16000,
    "slug": "al-haramain-dubai-night",
    "foto": "fotos/al-haramain-dubai-night.webp"
   },
@@ -339,3038 +339,3038 @@
    "perfume": "9 AM Dive",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 68200
+   "precio": 68000
   },
   {
    "marca": "Afnan",
    "perfume": "9 AM Pour Femme",
    "genero": "Femenino",
    "segmento": "Árabe",
-   "precio": 74400
+   "precio": 74100
   },
   {
    "marca": "Afnan",
    "perfume": "9 PM",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 66100
+   "precio": 65900
   },
   {
    "marca": "Afnan",
    "perfume": "9 PM Elixir",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 80500
+   "precio": 80300
   },
   {
    "marca": "Afnan",
    "perfume": "9 PM Night Out",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 103200
+   "precio": 102900
   },
   {
    "marca": "Afnan",
    "perfume": "9 PM Pour Femme",
    "genero": "Femenino",
    "segmento": "Árabe",
-   "precio": 76400
+   "precio": 76200
   },
   {
    "marca": "Afnan",
    "perfume": "9 PM Rebel",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 88800
+   "precio": 88500
   },
   {
    "marca": "Afnan",
    "perfume": "9 PM Rebel Kit",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 101200
+   "precio": 100900
   },
   {
    "marca": "Afnan",
    "perfume": "Edict Amberythme",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 72300
+   "precio": 72100
   },
   {
    "marca": "Afnan",
    "perfume": "Edict Ouddiction",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 72300
+   "precio": 72100
   },
   {
    "marca": "Afnan",
    "perfume": "Lynked Freedom",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 90900
+   "precio": 90600
   },
   {
    "marca": "Afnan",
    "perfume": "Rare Carbon",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 84700
+   "precio": 84400
   },
   {
    "marca": "Afnan",
    "perfume": "Rare Reef",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 82600
+   "precio": 82400
   },
   {
    "marca": "Afnan",
    "perfume": "Supremacy Collectors",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 115600
+   "precio": 115300
   },
   {
    "marca": "Afnan",
    "perfume": "Turathi Blue Kit",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 86700
+   "precio": 86500
   },
   {
    "marca": "Afnan",
    "perfume": "Turathi Brown",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 76400
+   "precio": 76200
   },
   {
    "marca": "Afnan",
    "perfume": "Turathi Electric",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 78500
+   "precio": 78300
   },
   {
    "marca": "Ahmed Al Maghribi",
    "perfume": "Aqua Oud",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 64000
+   "precio": 63800
   },
   {
    "marca": "Ahmed Al Maghribi",
    "perfume": "Ighraa",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 62000
+   "precio": 61800
   },
   {
    "marca": "Ahmed Al Maghribi",
    "perfume": "Ignite Oud",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 90900
+   "precio": 90600
   },
   {
    "marca": "Ahmed Al Maghribi",
    "perfume": "Kaaf",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 78500
+   "precio": 78300
   },
   {
    "marca": "Ahmed Al Maghribi",
    "perfume": "Kaaf Noir",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 76400
+   "precio": 76200
   },
   {
    "marca": "Ahmed Al Maghribi",
    "perfume": "Prometheus",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 66100
+   "precio": 65900
   },
   {
    "marca": "Ahmed Al Maghribi",
    "perfume": "White Tiger",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 72300
+   "precio": 72100
   },
   {
    "marca": "Ajmal",
    "perfume": "Aurum Summer",
    "genero": "Femenino",
    "segmento": "Árabe",
-   "precio": 57800
+   "precio": 57700
   },
   {
    "marca": "Ajmal",
    "perfume": "Crimson Santal",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 74400
+   "precio": 74100
   },
   {
    "marca": "Ajmal",
    "perfume": "Long Island Sunset",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 66100
+   "precio": 65900
   },
   {
    "marca": "Ajmal",
    "perfume": "Oud Allure",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 74400
+   "precio": 74100
   },
   {
    "marca": "Al Haramain",
    "perfume": "Amber Oud Gold 120 ml",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 105300
+   "precio": 105000
   },
   {
    "marca": "Al Haramain",
    "perfume": "Amber Oud Gold 200 ml",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 123900
+   "precio": 123500
   },
   {
    "marca": "Al Haramain",
    "perfume": "Amber Oud Gold 60 ml",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 78500
+   "precio": 78300
   },
   {
    "marca": "Al Haramain",
    "perfume": "Amber Oud Gold 999.9 75ml",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 90900
+   "precio": 90600
   },
   {
    "marca": "Al Haramain",
    "perfume": "Aqua Dubai 100 ml",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 101200
+   "precio": 100900
   },
   {
    "marca": "Al Haramain",
    "perfume": "Conception",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 72300
+   "precio": 72100
   },
   {
    "marca": "Al Haramain",
    "perfume": "Detour Noir",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 59900
+   "precio": 59700
   },
   {
    "marca": "Al Haramain",
    "perfume": "Detour Noir Eco",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 59900
+   "precio": 59700
   },
   {
    "marca": "Al Haramain",
    "perfume": "Detour Noir Exclusif",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 59900
+   "precio": 59700
   },
   {
    "marca": "Al Haramain",
    "perfume": "Dubai Night 100 ml",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 99100
+   "precio": 98800
   },
   {
    "marca": "Al Haramain",
    "perfume": "Exclusif Classic 60 ml",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 92900
+   "precio": 92700
   },
   {
    "marca": "Al Haramain",
    "perfume": "Harmony",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 72300
+   "precio": 72100
   },
   {
    "marca": "Al Haramain",
    "perfume": "Private Edition 60 ml",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 92900
+   "precio": 92700
   },
   {
    "marca": "Al Haramain",
    "perfume": "Ultra Violet 120 ml",
    "genero": "Femenino",
    "segmento": "Árabe",
-   "precio": 95000
+   "precio": 94700
   },
   {
    "marca": "Al Wataniah",
    "perfume": "Amnia",
    "genero": "Femenino",
    "segmento": "Árabe",
-   "precio": 57800
+   "precio": 57700
   },
   {
    "marca": "Al Wataniah",
    "perfume": "Durrat al Aroos",
    "genero": "Femenino",
    "segmento": "Árabe",
-   "precio": 53700
+   "precio": 53600
   },
   {
    "marca": "Al Wataniah",
    "perfume": "Sabah al Ward",
    "genero": "Femenino",
    "segmento": "Árabe",
-   "precio": 51600
+   "precio": 51500
   },
   {
    "marca": "Anfar",
    "perfume": "Dubai Chocolate Pistacho",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 53700
+   "precio": 53600
   },
   {
    "marca": "Arabiyat",
    "perfume": "Aariz",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 101200
+   "precio": 100900
   },
   {
    "marca": "Arabiyat",
    "perfume": "Al Najah",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 49600
+   "precio": 49400
   },
   {
    "marca": "Arabiyat",
    "perfume": "Mahd al Dhahab",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 113600
+   "precio": 113200
   },
   {
    "marca": "Arabiyat",
    "perfume": "Marwa Extrait",
    "genero": "Femenino",
    "segmento": "Árabe",
-   "precio": 113600
+   "precio": 113200
   },
   {
    "marca": "Arabiyat",
    "perfume": "Noire Absolu",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 92900
+   "precio": 92700
   },
   {
    "marca": "Arabiyat",
    "perfume": "Ramad",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 97100
+   "precio": 96800
   },
   {
    "marca": "Arabiyat",
    "perfume": "Ramad Earthy",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 105300
+   "precio": 105000
   },
   {
    "marca": "Ard al Zaafaran",
    "perfume": "Oud 24 Hours",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 53700
+   "precio": 53600
   },
   {
    "marca": "Armaf",
    "perfume": "Beach Party",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 66100
+   "precio": 65900
   },
   {
    "marca": "Armaf",
    "perfume": "CDN Urban Man Elixir",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 78500
+   "precio": 78300
   },
   {
    "marca": "Armaf",
    "perfume": "Check Mate King",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 78500
+   "precio": 78300
   },
   {
    "marca": "Armaf",
    "perfume": "Check Mate Queen",
    "genero": "Femenino",
    "segmento": "Árabe",
-   "precio": 80500
+   "precio": 80300
   },
   {
    "marca": "Armaf",
    "perfume": "Club de Nuit Iconic",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 80500
+   "precio": 80300
   },
   {
    "marca": "Armaf",
    "perfume": "Club de Nuit Intense Man",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 74400
+   "precio": 74100
   },
   {
    "marca": "Armaf",
    "perfume": "Club de Nuit Intense Woman",
    "genero": "Femenino",
    "segmento": "Árabe",
-   "precio": 70200
+   "precio": 70000
   },
   {
    "marca": "Armaf",
    "perfume": "Club de Nuit Maleka",
    "genero": "Femenino",
    "segmento": "Árabe",
-   "precio": 78500
+   "precio": 78300
   },
   {
    "marca": "Armaf",
    "perfume": "Club de Nuit Milestone",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 82600
+   "precio": 82400
   },
   {
    "marca": "Armaf",
    "perfume": "Club de Nuit Oud",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 107400
+   "precio": 107100
   },
   {
    "marca": "Armaf",
    "perfume": "Club de Nuit Sillage",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 76400
+   "precio": 76200
   },
   {
    "marca": "Armaf",
    "perfume": "Club de Nuit Untold",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 80500
+   "precio": 80300
   },
   {
    "marca": "Armaf",
    "perfume": "Club de Nuit Woman",
    "genero": "Femenino",
    "segmento": "Árabe",
-   "precio": 74400
+   "precio": 74100
   },
   {
    "marca": "Armaf",
    "perfume": "Dubai Night Midnight",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 92900
+   "precio": 92700
   },
   {
    "marca": "Armaf",
    "perfume": "Dunescape",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 88800
+   "precio": 88500
   },
   {
    "marca": "Armaf",
    "perfume": "Fragaby 1",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 55800
+   "precio": 55600
   },
   {
    "marca": "Armaf",
    "perfume": "Fragaby 2",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 55800
+   "precio": 55600
   },
   {
    "marca": "Armaf",
    "perfume": "Infinity",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 97100
+   "precio": 96800
   },
   {
    "marca": "Armaf",
    "perfume": "Island Bliss",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 72300
+   "precio": 72100
   },
   {
    "marca": "Armaf",
    "perfume": "Lions Club Monarque",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 76400
+   "precio": 76200
   },
   {
    "marca": "Armaf",
    "perfume": "Odyssey Aqua",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 74400
+   "precio": 74100
   },
   {
    "marca": "Armaf",
    "perfume": "Odyssey Artisto",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 80500
+   "precio": 80300
   },
   {
    "marca": "Armaf",
    "perfume": "Odyssey Bahamas",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 59900
+   "precio": 59700
   },
   {
    "marca": "Armaf",
    "perfume": "Odyssey Candee",
    "genero": "Femenino",
    "segmento": "Árabe",
-   "precio": 59900
+   "precio": 59700
   },
   {
    "marca": "Armaf",
    "perfume": "Odyssey Chocolate",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 39300
+   "precio": 39200
   },
   {
    "marca": "Armaf",
    "perfume": "Odyssey Go Mango",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 57800
+   "precio": 57700
   },
   {
    "marca": "Armaf",
    "perfume": "Odyssey Homme",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 59900
+   "precio": 59700
   },
   {
    "marca": "Armaf",
    "perfume": "Odyssey Homme 200 ml",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 82600
+   "precio": 82400
   },
   {
    "marca": "Armaf",
    "perfume": "Odyssey Limoni",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 57800
+   "precio": 57700
   },
   {
    "marca": "Armaf",
    "perfume": "Odyssey Mandarin Sky",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 64000
+   "precio": 63800
   },
   {
    "marca": "Armaf",
    "perfume": "Odyssey Mandarin Sky 200 ml",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 88800
+   "precio": 88500
   },
   {
    "marca": "Armaf",
    "perfume": "Odyssey Mandarin Sky Elixir",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 80500
+   "precio": 80300
   },
   {
    "marca": "Armaf",
    "perfume": "Odyssey Marshmallow",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 59900
+   "precio": 59700
   },
   {
    "marca": "Armaf",
    "perfume": "Odyssey Mega",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 62000
+   "precio": 61800
   },
   {
    "marca": "Armaf",
    "perfume": "Odyssey Mega 200 ml",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 80500
+   "precio": 80300
   },
   {
    "marca": "Armaf",
    "perfume": "Odyssey White",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 72300
+   "precio": 72100
   },
   {
    "marca": "Armaf",
    "perfume": "Odyssey White 200 ml",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 84700
+   "precio": 84400
   },
   {
    "marca": "Armaf",
    "perfume": "Precieux I",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 111500
+   "precio": 111200
   },
   {
    "marca": "Armaf",
    "perfume": "Precieux IV",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 107400
+   "precio": 107100
   },
   {
    "marca": "Armaf",
    "perfume": "SHK I",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 74400
+   "precio": 74100
   },
   {
    "marca": "Armaf",
    "perfume": "SHK III",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 84700
+   "precio": 84400
   },
   {
    "marca": "Armaf",
    "perfume": "SHK IV",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 84700
+   "precio": 84400
   },
   {
    "marca": "Armaf",
    "perfume": "Scentasy",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 62000
+   "precio": 61800
   },
   {
    "marca": "Armaf",
    "perfume": "Tag Uomo Rosso",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 66100
+   "precio": 65900
   },
   {
    "marca": "Armaf",
    "perfume": "Uniq Effects of Uniq",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 53700
+   "precio": 53600
   },
   {
    "marca": "Armaf",
    "perfume": "Uniq Forever Elixir",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 53700
+   "precio": 53600
   },
   {
    "marca": "Armaf",
    "perfume": "X Christian Provenzano III",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 121800
+   "precio": 121500
   },
   {
    "marca": "Armaf",
    "perfume": "Yum Yum",
    "genero": "Femenino",
    "segmento": "Árabe",
-   "precio": 80500
+   "precio": 80300
   },
   {
    "marca": "Asdaaf",
    "perfume": "Ameerat al Arab",
    "genero": "Femenino",
    "segmento": "Árabe",
-   "precio": 55800
+   "precio": 55600
   },
   {
    "marca": "Asdaaf",
    "perfume": "Ameraat al Arab Prive Rose",
    "genero": "Femenino",
    "segmento": "Árabe",
-   "precio": 55800
+   "precio": 55600
   },
   {
    "marca": "Aurora Scents",
    "perfume": "The Enchanted Moon",
    "genero": "Femenino",
    "segmento": "Árabe",
-   "precio": 101200
+   "precio": 100900
   },
   {
    "marca": "Bharara",
    "perfume": "Chocolate",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 101200
+   "precio": 100900
   },
   {
    "marca": "Bharara",
    "perfume": "Enigma",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 90900
+   "precio": 90600
   },
   {
    "marca": "Bharara",
    "perfume": "King 150 ml",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 115600
+   "precio": 115300
   },
   {
    "marca": "Bharara",
    "perfume": "King EDP 100 ml",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 103200
+   "precio": 102900
   },
   {
    "marca": "Bharara",
    "perfume": "King Gold Edition",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 130100
+   "precio": 129700
   },
   {
    "marca": "Bharara",
    "perfume": "King Parfum",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 111500
+   "precio": 111200
   },
   {
    "marca": "Bharara",
    "perfume": "King Soleil",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 132100
+   "precio": 131800
   },
   {
    "marca": "Bharara",
    "perfume": "Kit Collection 8 X 10 ml",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 119800
+   "precio": 119400
   },
   {
    "marca": "Bharara",
    "perfume": "Onyx",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 107400
+   "precio": 107100
   },
   {
    "marca": "Bharara",
    "perfume": "Pharaoh Ramsses I",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 121800
+   "precio": 121500
   },
   {
    "marca": "Bharara",
    "perfume": "Pharaoh Ramsses II",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 121800
+   "precio": 121500
   },
   {
    "marca": "Bharara",
    "perfume": "Rey de Reyes",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 126000
+   "precio": 125600
   },
   {
    "marca": "Bharara",
    "perfume": "Rohit Azure",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 74400
+   "precio": 74100
   },
   {
    "marca": "Bharara",
    "perfume": "Rome Melancholia",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 78500
+   "precio": 78300
   },
   {
    "marca": "Bharara",
    "perfume": "Rome Paradoxe",
    "genero": "Femenino",
    "segmento": "Árabe",
-   "precio": 80500
+   "precio": 80300
   },
   {
    "marca": "Bharara",
    "perfume": "Rome Pour Femme",
    "genero": "Femenino",
    "segmento": "Árabe",
-   "precio": 70200
+   "precio": 70000
   },
   {
    "marca": "Bharara",
    "perfume": "Rome Pour Homme",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 80500
+   "precio": 80300
   },
   {
    "marca": "Bidaya",
    "perfume": "Bad Angel",
    "genero": "Femenino",
    "segmento": "Árabe",
-   "precio": 76400
+   "precio": 76200
   },
   {
    "marca": "Borouj",
    "perfume": "Kit Collection 8 X10 ml",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 90900
+   "precio": 90600
   },
   {
    "marca": "Borouj",
    "perfume": "Perlador",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 101200
+   "precio": 100900
   },
   {
    "marca": "Dumont",
    "perfume": "Nitro Red",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 74400
+   "precio": 74100
   },
   {
    "marca": "Dumont",
    "perfume": "Nitro Red Intensely",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 82600
+   "precio": 82400
   },
   {
    "marca": "Dumont",
    "perfume": "Nitro White",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 78500
+   "precio": 78300
   },
   {
    "marca": "Emper",
    "perfume": "Arabia Code",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 70200
+   "precio": 70000
   },
   {
    "marca": "Emper",
    "perfume": "Phantom My Hero",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 57800
+   "precio": 57700
   },
   {
    "marca": "Emper",
    "perfume": "Stallion 53",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 59900
+   "precio": 59700
   },
   {
    "marca": "Fragrance World",
    "perfume": "Ceaser Giovanni Lorenzi",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 80500
+   "precio": 80300
   },
   {
    "marca": "French Avenue",
    "perfume": "Amber Empire",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 88800
+   "precio": 88500
   },
   {
    "marca": "French Avenue",
    "perfume": "Aromatix Xandal",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 136300
+   "precio": 135900
   },
   {
    "marca": "French Avenue",
    "perfume": "Atlantis",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 84700
+   "precio": 84400
   },
   {
    "marca": "French Avenue",
    "perfume": "Azzure Oud",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 74400
+   "precio": 74100
   },
   {
    "marca": "French Avenue",
    "perfume": "Cocoa Morado",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 70200
+   "precio": 70000
   },
   {
    "marca": "French Avenue",
    "perfume": "El Dorado",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 86700
+   "precio": 86500
   },
   {
    "marca": "French Avenue",
    "perfume": "Fierte",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 68200
+   "precio": 68000
   },
   {
    "marca": "French Avenue",
    "perfume": "Liquid Brun",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 82600
+   "precio": 82400
   },
   {
    "marca": "French Avenue",
    "perfume": "Liquid Brun Limited Edition 150 ml",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 109400
+   "precio": 109100
   },
   {
    "marca": "French Avenue",
    "perfume": "Marmara",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 84700
+   "precio": 84400
   },
   {
    "marca": "French Avenue",
    "perfume": "Noble Cedar",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 105300
+   "precio": 105000
   },
   {
    "marca": "French Avenue",
    "perfume": "Royal Blend Sequoia",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 76400
+   "precio": 76200
   },
   {
    "marca": "French Avenue",
    "perfume": "Spectre Ghost",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 80500
+   "precio": 80300
   },
   {
    "marca": "French Avenue",
    "perfume": "Veneno Bianco",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 86700
+   "precio": 86500
   },
   {
    "marca": "French Avenue",
    "perfume": "Veneno Black",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 88800
+   "precio": 88500
   },
   {
    "marca": "French Avenue",
    "perfume": "Vulcan Black Friday",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 84700
+   "precio": 84400
   },
   {
    "marca": "French Avenue",
    "perfume": "Vulcan Feu",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 84700
+   "precio": 84400
   },
   {
    "marca": "Gulf Orchid",
    "perfume": "Yatch Club",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 72300
+   "precio": 72100
   },
   {
    "marca": "Jo Milano",
    "perfume": "Full House",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 148700
+   "precio": 148200
   },
   {
    "marca": "Jo Milano",
    "perfume": "Moon",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 136300
+   "precio": 135900
   },
   {
    "marca": "Jo Milano",
    "perfume": "Parfum Coffret I",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 165200
+   "precio": 164700
   },
   {
    "marca": "Jo Milano",
    "perfume": "Parfum Coffret II",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 165200
+   "precio": 164700
   },
   {
    "marca": "Jo Milano",
    "perfume": "Rouge Extrait",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 136300
+   "precio": 135900
   },
   {
    "marca": "Jo Milano",
    "perfume": "Royale",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 148700
+   "precio": 148200
   },
   {
    "marca": "Jo Milano",
    "perfume": "Wildcard",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 148700
+   "precio": 148200
   },
   {
    "marca": "Khadlaj",
    "perfume": "Island",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 70200
+   "precio": 70000
   },
   {
    "marca": "L'Affair",
    "perfume": "Summer Shockwave",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 64000
+   "precio": 63800
   },
   {
    "marca": "Lattafa",
    "perfume": "Ajwad",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 51600
+   "precio": 51500
   },
   {
    "marca": "Lattafa",
    "perfume": "Al Jawhara",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 70200
+   "precio": 70000
   },
   {
    "marca": "Lattafa",
    "perfume": "Al Noble Safeer",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 57800
+   "precio": 57700
   },
   {
    "marca": "Lattafa",
    "perfume": "Al Qiam Gold",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 59900
+   "precio": 59700
   },
   {
    "marca": "Lattafa",
    "perfume": "Ameer Al Oudh",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 47500
+   "precio": 47400
   },
   {
    "marca": "Lattafa",
    "perfume": "Ana Abiyedh Coral",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 51600
+   "precio": 51500
   },
   {
    "marca": "Lattafa",
    "perfume": "Angham",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 66100
+   "precio": 65900
   },
   {
    "marca": "Lattafa",
    "perfume": "Angham Second Song",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 64000
+   "precio": 63800
   },
   {
    "marca": "Lattafa",
    "perfume": "Ansaam Gold",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 57800
+   "precio": 57700
   },
   {
    "marca": "Lattafa",
    "perfume": "Antique",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 70200
+   "precio": 70000
   },
   {
    "marca": "Lattafa",
    "perfume": "Asad",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 64000
+   "precio": 63800
   },
   {
    "marca": "Lattafa",
    "perfume": "Asad Bourbon",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 74400
+   "precio": 74100
   },
   {
    "marca": "Lattafa",
    "perfume": "Asad Elixir",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 74400
+   "precio": 74100
   },
   {
    "marca": "Lattafa",
    "perfume": "Asad Zanzibar Edicion Limitada",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 59900
+   "precio": 59700
   },
   {
    "marca": "Lattafa",
    "perfume": "Atheeri",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 101200
+   "precio": 100900
   },
   {
    "marca": "Lattafa",
    "perfume": "Atlas",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 72300
+   "precio": 72100
   },
   {
    "marca": "Lattafa",
    "perfume": "Badee Al Oud Honor & Glory",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 59900
+   "precio": 59700
   },
   {
    "marca": "Lattafa",
    "perfume": "Badee al Oud Amethyst",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 53700
+   "precio": 53600
   },
   {
    "marca": "Lattafa",
    "perfume": "Badee al Oud Noble Blush",
    "genero": "Femenino",
    "segmento": "Árabe",
-   "precio": 62000
+   "precio": 61800
   },
   {
    "marca": "Lattafa",
    "perfume": "Badee al Oud Sublime",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 66100
+   "precio": 65900
   },
   {
    "marca": "Lattafa",
    "perfume": "Badee al Oud for Glory",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 59900
+   "precio": 59700
   },
   {
    "marca": "Lattafa",
    "perfume": "Confidential Private Gold",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 57800
+   "precio": 57700
   },
   {
    "marca": "Lattafa",
    "perfume": "Dinasty",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 62000
+   "precio": 61800
   },
   {
    "marca": "Lattafa",
    "perfume": "Dream of Haze",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 88800
+   "precio": 88500
   },
   {
    "marca": "Lattafa",
    "perfume": "Eclaire",
    "genero": "Femenino",
    "segmento": "Árabe",
-   "precio": 84700
+   "precio": 84400
   },
   {
    "marca": "Lattafa",
    "perfume": "Emaan",
    "genero": "Femenino",
    "segmento": "Árabe",
-   "precio": 59900
+   "precio": 59700
   },
   {
    "marca": "Lattafa",
    "perfume": "Emeer",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 86700
+   "precio": 86500
   },
   {
    "marca": "Lattafa",
    "perfume": "Eternal Oud",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 57800
+   "precio": 57700
   },
   {
    "marca": "Lattafa",
    "perfume": "Fakhar Extrait",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 72300
+   "precio": 72100
   },
   {
    "marca": "Lattafa",
    "perfume": "Fakhar Platin",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 62000
+   "precio": 61800
   },
   {
    "marca": "Lattafa",
    "perfume": "Fakhar Rose",
    "genero": "Femenino",
    "segmento": "Árabe",
-   "precio": 68200
+   "precio": 68000
   },
   {
    "marca": "Lattafa",
    "perfume": "Fakhar Silver",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 64000
+   "precio": 63800
   },
   {
    "marca": "Lattafa",
    "perfume": "Give Me Gourmand (lila)",
    "genero": "Femenino",
    "segmento": "Árabe",
-   "precio": 84700
+   "precio": 84400
   },
   {
    "marca": "Lattafa",
    "perfume": "Haya",
    "genero": "Femenino",
    "segmento": "Árabe",
-   "precio": 68200
+   "precio": 68000
   },
   {
    "marca": "Lattafa",
    "perfume": "Hayaati Black",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 53700
+   "precio": 53600
   },
   {
    "marca": "Lattafa",
    "perfume": "Hayaati Florence",
    "genero": "Femenino",
    "segmento": "Árabe",
-   "precio": 55800
+   "precio": 55600
   },
   {
    "marca": "Lattafa",
    "perfume": "Hayaati Gold Elixir",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 47500
+   "precio": 47400
   },
   {
    "marca": "Lattafa",
    "perfume": "Hayaati al Maleky",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 51600
+   "precio": 51500
   },
   {
    "marca": "Lattafa",
    "perfume": "Her Confession",
    "genero": "Femenino",
    "segmento": "Árabe",
-   "precio": 78500
+   "precio": 78300
   },
   {
    "marca": "Lattafa",
    "perfume": "His Confession",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 82600
+   "precio": 82400
   },
   {
    "marca": "Lattafa",
    "perfume": "Ishq al Shuyuqh Gold",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 64000
+   "precio": 63800
   },
   {
    "marca": "Lattafa",
    "perfume": "Ishq al Shuyuqh Silver",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 62000
+   "precio": 61800
   },
   {
    "marca": "Lattafa",
    "perfume": "Jasoor",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 64000
+   "precio": 63800
   },
   {
    "marca": "Lattafa",
    "perfume": "Jouri",
    "genero": "Femenino",
    "segmento": "Árabe",
-   "precio": 66100
+   "precio": 65900
   },
   {
    "marca": "Lattafa",
    "perfume": "Khamrah",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 72300
+   "precio": 72100
   },
   {
    "marca": "Lattafa",
    "perfume": "Khamrah Dukhan",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 59900
+   "precio": 59700
   },
   {
    "marca": "Lattafa",
    "perfume": "Khamrah Qawah",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 59900
+   "precio": 59700
   },
   {
    "marca": "Lattafa",
    "perfume": "Khamrah Waha",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 76400
+   "precio": 76200
   },
   {
    "marca": "Lattafa",
    "perfume": "Liam Grey",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 51600
+   "precio": 51500
   },
   {
    "marca": "Lattafa",
    "perfume": "Mashrabya",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 51600
+   "precio": 51500
   },
   {
    "marca": "Lattafa",
    "perfume": "Mayar",
    "genero": "Femenino",
    "segmento": "Árabe",
-   "precio": 57800
+   "precio": 57700
   },
   {
    "marca": "Lattafa",
    "perfume": "Mayar Cherry",
    "genero": "Femenino",
    "segmento": "Árabe",
-   "precio": 57800
+   "precio": 57700
   },
   {
    "marca": "Lattafa",
    "perfume": "Mayar Natural Intense",
    "genero": "Femenino",
    "segmento": "Árabe",
-   "precio": 59900
+   "precio": 59700
   },
   {
    "marca": "Lattafa",
    "perfume": "Musamam",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 66100
+   "precio": 65900
   },
   {
    "marca": "Lattafa",
    "perfume": "Musamam Black Int",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 82600
+   "precio": 82400
   },
   {
    "marca": "Lattafa",
    "perfume": "Musamam White",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 88800
+   "precio": 88500
   },
   {
    "marca": "Lattafa",
    "perfume": "Najris",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 80500
+   "precio": 80300
   },
   {
    "marca": "Lattafa",
    "perfume": "Nashama al Caprice",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 59900
+   "precio": 59700
   },
   {
    "marca": "Lattafa",
    "perfume": "Nasheet",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 45500
+   "precio": 45300
   },
   {
    "marca": "Lattafa",
    "perfume": "Nebras Elixir",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 66100
+   "precio": 65900
   },
   {
    "marca": "Lattafa",
    "perfume": "Opulent Dubai",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 57800
+   "precio": 57700
   },
   {
    "marca": "Lattafa",
    "perfume": "Petra",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 59900
+   "precio": 59700
   },
   {
    "marca": "Lattafa",
    "perfume": "Pure Crystal",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 72300
+   "precio": 72100
   },
   {
    "marca": "Lattafa",
    "perfume": "Qaed al Fursan",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 55800
+   "precio": 55600
   },
   {
    "marca": "Lattafa",
    "perfume": "Qaed al Fursan Unlimited",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 49600
+   "precio": 49400
   },
   {
    "marca": "Lattafa",
    "perfume": "Qaed al Fursan Untamed",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 47500
+   "precio": 47400
   },
   {
    "marca": "Lattafa",
    "perfume": "Qimmah Woman",
    "genero": "Femenino",
    "segmento": "Árabe",
-   "precio": 62000
+   "precio": 61800
   },
   {
    "marca": "Lattafa",
    "perfume": "Ramz Gold",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 47500
+   "precio": 47400
   },
   {
    "marca": "Lattafa",
    "perfume": "Ramz Silver",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 47500
+   "precio": 47400
   },
   {
    "marca": "Lattafa",
    "perfume": "Sehr",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 64000
+   "precio": 63800
   },
   {
    "marca": "Lattafa",
    "perfume": "Shaeen Gold",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 59900
+   "precio": 59700
   },
   {
    "marca": "Lattafa",
    "perfume": "Sherif",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 57800
+   "precio": 57700
   },
   {
    "marca": "Lattafa",
    "perfume": "Sondos",
    "genero": "Femenino",
    "segmento": "Árabe",
-   "precio": 78500
+   "precio": 78300
   },
   {
    "marca": "Lattafa",
    "perfume": "Teriaq",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 66100
+   "precio": 65900
   },
   {
    "marca": "Lattafa",
    "perfume": "Teriaq Intense",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 72300
+   "precio": 72100
   },
   {
    "marca": "Lattafa",
    "perfume": "Tharwah Gold",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 101200
+   "precio": 100900
   },
   {
    "marca": "Lattafa",
    "perfume": "The Kingdom Men",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 68200
+   "precio": 68000
   },
   {
    "marca": "Lattafa",
    "perfume": "The Kingdom Men Kit",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 74400
+   "precio": 74100
   },
   {
    "marca": "Lattafa",
    "perfume": "The Kingdom Woman",
    "genero": "Femenino",
    "segmento": "Árabe",
-   "precio": 66100
+   "precio": 65900
   },
   {
    "marca": "Lattafa",
    "perfume": "Toleen",
    "genero": "Femenino",
    "segmento": "Árabe",
-   "precio": 82600
+   "precio": 82400
   },
   {
    "marca": "Lattafa",
    "perfume": "Toreau de Combat",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 74400
+   "precio": 74100
   },
   {
    "marca": "Lattafa",
    "perfume": "Victoria",
    "genero": "Femenino",
    "segmento": "Árabe",
-   "precio": 70200
+   "precio": 70000
   },
   {
    "marca": "Lattafa",
    "perfume": "Vintage Radio",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 74400
+   "precio": 74100
   },
   {
    "marca": "Lattafa",
    "perfume": "Winners Trophy",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 64000
+   "precio": 63800
   },
   {
    "marca": "Lattafa",
    "perfume": "Yara Candy",
    "genero": "Femenino",
    "segmento": "Árabe",
-   "precio": 66100
+   "precio": 65900
   },
   {
    "marca": "Lattafa",
    "perfume": "Yara Elixir",
    "genero": "Femenino",
    "segmento": "Árabe",
-   "precio": 68200
+   "precio": 68000
   },
   {
    "marca": "Lattafa",
    "perfume": "Yara Moi",
    "genero": "Femenino",
    "segmento": "Árabe",
-   "precio": 59900
+   "precio": 59700
   },
   {
    "marca": "Lattafa",
    "perfume": "Yara Pink",
    "genero": "Femenino",
    "segmento": "Árabe",
-   "precio": 72300
+   "precio": 72100
   },
   {
    "marca": "Lattafa",
    "perfume": "Yara Tous",
    "genero": "Femenino",
    "segmento": "Árabe",
-   "precio": 57800
+   "precio": 57700
   },
   {
    "marca": "Maison Alhambra",
    "perfume": "Avant Silk",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 49600
+   "precio": 49400
   },
   {
    "marca": "Maison Alhambra",
    "perfume": "Bad Femme",
    "genero": "Femenino",
    "segmento": "Árabe",
-   "precio": 57800
+   "precio": 57700
   },
   {
    "marca": "Maison Alhambra",
    "perfume": "Between Us",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 66100
+   "precio": 65900
   },
   {
    "marca": "Maison Alhambra",
    "perfume": "Candid Tonight",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 57800
+   "precio": 57700
   },
   {
    "marca": "Maison Alhambra",
    "perfume": "Dark Aoud",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 57800
+   "precio": 57700
   },
   {
    "marca": "Maison Alhambra",
    "perfume": "Dark Door Intense",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 51600
+   "precio": 51500
   },
   {
    "marca": "Maison Alhambra",
    "perfume": "Decadent Dream",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 51600
+   "precio": 51500
   },
   {
    "marca": "Maison Alhambra",
    "perfume": "Delilah",
    "genero": "Femenino",
    "segmento": "Árabe",
-   "precio": 70200
+   "precio": 70000
   },
   {
    "marca": "Maison Alhambra",
    "perfume": "Eternal Touch",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 57800
+   "precio": 57700
   },
   {
    "marca": "Maison Alhambra",
    "perfume": "Exclusif Oud",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 51600
+   "precio": 51500
   },
   {
    "marca": "Maison Alhambra",
    "perfume": "Extravagant Lover",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 49600
+   "precio": 49400
   },
   {
    "marca": "Maison Alhambra",
    "perfume": "Galactic Men Intense",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 51600
+   "precio": 51500
   },
   {
    "marca": "Maison Alhambra",
    "perfume": "Glacier Bold",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 57800
+   "precio": 57700
   },
   {
    "marca": "Maison Alhambra",
    "perfume": "In Perfect Harmony",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 57800
+   "precio": 57700
   },
   {
    "marca": "Maison Alhambra",
    "perfume": "Infini Intoxicated Cherry",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 49600
+   "precio": 49400
   },
   {
    "marca": "Maison Alhambra",
    "perfume": "Jean Lowe Inmortal",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 57800
+   "precio": 57700
   },
   {
    "marca": "Maison Alhambra",
    "perfume": "Jean Lowe Summer Vibes",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 62000
+   "precio": 61800
   },
   {
    "marca": "Maison Alhambra",
    "perfume": "Jean Lowe Vibe",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 64000
+   "precio": 63800
   },
   {
    "marca": "Maison Alhambra",
    "perfume": "La Vivacite",
    "genero": "Femenino",
    "segmento": "Árabe",
-   "precio": 59900
+   "precio": 59700
   },
   {
    "marca": "Maison Alhambra",
    "perfume": "Lovely Cherie",
    "genero": "Femenino",
    "segmento": "Árabe",
-   "precio": 57800
+   "precio": 57700
   },
   {
    "marca": "Maison Alhambra",
    "perfume": "Luxe Nightlife",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 55800
+   "precio": 55600
   },
   {
    "marca": "Maison Alhambra",
    "perfume": "Luxe Street",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 59900
+   "precio": 59700
   },
   {
    "marca": "Maison Alhambra",
    "perfume": "No. 2 Men",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 55800
+   "precio": 55600
   },
   {
    "marca": "Maison Alhambra",
    "perfume": "Olivia",
    "genero": "Femenino",
    "segmento": "Árabe",
-   "precio": 59900
+   "precio": 59700
   },
   {
    "marca": "Maison Alhambra",
    "perfume": "Opera Rouge",
    "genero": "Femenino",
    "segmento": "Árabe",
-   "precio": 45500
+   "precio": 45300
   },
   {
    "marca": "Maison Alhambra",
    "perfume": "Pacific Blue",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 57800
+   "precio": 57700
   },
   {
    "marca": "Maison Alhambra",
    "perfume": "Philos Pura",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 51600
+   "precio": 51500
   },
   {
    "marca": "Maison Alhambra",
    "perfume": "Philos Rosso",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 47500
+   "precio": 47400
   },
   {
    "marca": "Maison Alhambra",
    "perfume": "Rose Petals",
    "genero": "Femenino",
    "segmento": "Árabe",
-   "precio": 47500
+   "precio": 47400
   },
   {
    "marca": "Maison Alhambra",
    "perfume": "Rose Seduction VIP",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 68200
+   "precio": 68000
   },
   {
    "marca": "Maison Alhambra",
    "perfume": "Salvo EDP",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 66100
+   "precio": 65900
   },
   {
    "marca": "Maison Alhambra",
    "perfume": "Salvo Elixir",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 55800
+   "precio": 55600
   },
   {
    "marca": "Maison Alhambra",
    "perfume": "Salvo Intense",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 64000
+   "precio": 63800
   },
   {
    "marca": "Maison Alhambra",
    "perfume": "Sceptre Desert",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 53700
+   "precio": 53600
   },
   {
    "marca": "Maison Alhambra",
    "perfume": "Sceptre Malachite",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 59900
+   "precio": 59700
   },
   {
    "marca": "Maison Alhambra",
    "perfume": "Smoky Touch",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 57800
+   "precio": 57700
   },
   {
    "marca": "Maison Alhambra",
    "perfume": "Summit Elixir",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 59900
+   "precio": 59700
   },
   {
    "marca": "Maison Alhambra",
    "perfume": "Tonic Malt",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 47500
+   "precio": 47400
   },
   {
    "marca": "Maison Alhambra",
    "perfume": "Toro Pour Homme Glace",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 49600
+   "precio": 49400
   },
   {
    "marca": "Maison Alhambra",
    "perfume": "True Word",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 45500
+   "precio": 45300
   },
   {
    "marca": "Maison Alhambra",
    "perfume": "Your Touch Extrait",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 47500
+   "precio": 47400
   },
   {
    "marca": "Maison Alhambra",
    "perfume": "Your Touch Fearless",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 55800
+   "precio": 55600
   },
   {
    "marca": "Maison Alhambra",
    "perfume": "Your Touch Intense",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 57800
+   "precio": 57700
   },
   {
    "marca": "Matin Martin",
    "perfume": "Crown",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 95000
+   "precio": 94700
   },
   {
    "marca": "Matin Martin",
    "perfume": "Jameela",
    "genero": "Femenino",
    "segmento": "Árabe",
-   "precio": 90900
+   "precio": 90600
   },
   {
    "marca": "Matin Martin",
    "perfume": "Santorini",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 107400
+   "precio": 107100
   },
   {
    "marca": "Matin Martin",
    "perfume": "Shahama",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 95000
+   "precio": 94700
   },
   {
    "marca": "Mykonos",
    "perfume": "California Signature",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 57800
+   "precio": 57700
   },
   {
    "marca": "Nayaat",
    "perfume": "XLNC Imperium 200 ml",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 103200
+   "precio": 102900
   },
   {
    "marca": "Nusuk",
    "perfume": "Ateeq",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 86700
+   "precio": 86500
   },
   {
    "marca": "Orientica",
    "perfume": "Amber Rouge",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 107400
+   "precio": 107100
   },
   {
    "marca": "Orientica",
    "perfume": "Areej Oud Anaqa",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 70200
+   "precio": 70000
   },
   {
    "marca": "Orientica",
    "perfume": "Gift Set Oud Saffron",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 121800
+   "precio": 121500
   },
   {
    "marca": "Orientica",
    "perfume": "Royal Amber",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 117700
+   "precio": 117400
   },
   {
    "marca": "Orientica",
    "perfume": "Royal Bleu",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 107400
+   "precio": 107100
   },
   {
    "marca": "Orientica",
    "perfume": "Velvet Gold",
    "genero": "Femenino",
    "segmento": "Árabe",
-   "precio": 107400
+   "precio": 107100
   },
   {
    "marca": "Orientica",
    "perfume": "XO Xclusif Bleu",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 88800
+   "precio": 88500
   },
   {
    "marca": "Orientica",
    "perfume": "XO Xclusif Classic",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 88800
+   "precio": 88500
   },
   {
    "marca": "Paris Corner",
    "perfume": "Farah",
    "genero": "Femenino",
    "segmento": "Árabe",
-   "precio": 59900
+   "precio": 59700
   },
   {
    "marca": "Paris Corner",
    "perfume": "North Stag Neuf Ix",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 66100
+   "precio": 65900
   },
   {
    "marca": "Paris Corner",
    "perfume": "Prodigy",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 66100
+   "precio": 65900
   },
   {
    "marca": "Paris Corner",
    "perfume": "Voux Zingy",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 64000
+   "precio": 63800
   },
   {
    "marca": "Rasasi",
    "perfume": "Dareej Pour Homme",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 66100
+   "precio": 65900
   },
   {
    "marca": "Rasasi",
    "perfume": "Hawas Black",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 74400
+   "precio": 74100
   },
   {
    "marca": "Rasasi",
    "perfume": "Hawas Diva",
    "genero": "Femenino",
    "segmento": "Árabe",
-   "precio": 80500
+   "precio": 80300
   },
   {
    "marca": "Rasasi",
    "perfume": "Hawas Elixir",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 64000
+   "precio": 63800
   },
   {
    "marca": "Rasasi",
    "perfume": "Hawas Ice",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 70200
+   "precio": 70000
   },
   {
    "marca": "Rasasi",
    "perfume": "Hawas Kobra",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 74400
+   "precio": 74100
   },
   {
    "marca": "Rasasi",
    "perfume": "Hawas Malibu",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 70200
+   "precio": 70000
   },
   {
    "marca": "Rasasi",
    "perfume": "Hawas Tropical",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 68200
+   "precio": 68000
   },
   {
    "marca": "Rasasi",
    "perfume": "Hawas Verde",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 86700
+   "precio": 86500
   },
   {
    "marca": "Rasasi",
    "perfume": "Hawas for Him",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 62000
+   "precio": 61800
   },
   {
    "marca": "Rasasi",
    "perfume": "La Yuqawan Pour Homme",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 117700
+   "precio": 117400
   },
   {
    "marca": "Rasasi",
    "perfume": "Shurah Pour Homme",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 70200
+   "precio": 70000
   },
   {
    "marca": "Rave",
    "perfume": "Nardo Red",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 47500
+   "precio": 47400
   },
   {
    "marca": "Rave",
    "perfume": "Now Men (negro)",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 53700
+   "precio": 53600
   },
   {
    "marca": "Rave",
    "perfume": "Now Rage",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 51600
+   "precio": 51500
   },
   {
    "marca": "Rave",
    "perfume": "Now Women",
    "genero": "Femenino",
    "segmento": "Árabe",
-   "precio": 53700
+   "precio": 53600
   },
   {
    "marca": "Rayhaan",
    "perfume": "Aquatica",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 62000
+   "precio": 61800
   },
   {
    "marca": "Rayhaan",
    "perfume": "Elixir",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 64000
+   "precio": 63800
   },
   {
    "marca": "Rayhaan",
    "perfume": "Jungle Vibe",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 64000
+   "precio": 63800
   },
   {
    "marca": "Rayhaan",
    "perfume": "Nocturno",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 64000
+   "precio": 63800
   },
   {
    "marca": "Rayhaan",
    "perfume": "Terra",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 62000
+   "precio": 61800
   },
   {
    "marca": "Rayhaan",
    "perfume": "Tropical Vibe",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 62000
+   "precio": 61800
   },
   {
    "marca": "Riiffs",
    "perfume": "Frezee in Flames",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 90900
+   "precio": 90600
   },
   {
    "marca": "Riiffs",
    "perfume": "Momento",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 76400
+   "precio": 76200
   },
   {
    "marca": "Riiffs",
    "perfume": "Virtus",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 80500
+   "precio": 80300
   },
   {
    "marca": "Swiss Arabian",
    "perfume": "Enigma of Taif",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 107400
+   "precio": 107100
   },
   {
    "marca": "Swiss Arabian",
    "perfume": "Essence of Casablanca",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 107400
+   "precio": 107100
   },
   {
    "marca": "Swiss Arabian",
    "perfume": "Incense 01",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 90900
+   "precio": 90600
   },
   {
    "marca": "Swiss Arabian",
    "perfume": "Musk 07",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 90900
+   "precio": 90600
   },
   {
    "marca": "Swiss Arabian",
    "perfume": "Musk 74 Poudre",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 90900
+   "precio": 90600
   },
   {
    "marca": "Swiss Arabian",
    "perfume": "Shagaf Amber Infusion",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 97100
+   "precio": 96800
   },
   {
    "marca": "Swiss Arabian",
    "perfume": "Tobacco 01",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 90900
+   "precio": 90600
   },
   {
    "marca": "Swiss Arabian",
    "perfume": "Vanilla 01",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 90900
+   "precio": 90600
   },
   {
    "marca": "Zakat",
    "perfume": "Jamrah Blanc",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 64000
+   "precio": 63800
   },
   {
    "marca": "Zakat",
    "perfume": "World Cup",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 82600
+   "precio": 82400
   },
   {
    "marca": "Zimaya",
    "perfume": "Sharaf the Club",
    "genero": "Masculino",
    "segmento": "Árabe",
-   "precio": 70200
+   "precio": 70000
   },
   {
    "marca": "Zimaya",
    "perfume": "Tiramisu Caramel",
    "genero": "Unisex",
    "segmento": "Árabe",
-   "precio": 62000
+   "precio": 61800
   },
   {
    "marca": "Armani",
    "perfume": "Code EDP 100 ml",
    "genero": "Masculino",
    "segmento": "Diseñador",
-   "precio": 225000
+   "precio": 224400
   },
   {
    "marca": "Armani",
    "perfume": "Stronger With You Intensely",
    "genero": "Masculino",
    "segmento": "Diseñador",
-   "precio": 214700
+   "precio": 214100
   },
   {
    "marca": "Azzaro",
    "perfume": "The Most Wanted EDP Intense",
    "genero": "Masculino",
    "segmento": "Diseñador",
-   "precio": 173400
+   "precio": 172900
   },
   {
    "marca": "Azzaro",
    "perfume": "The Most Wanted Forever Elixir",
    "genero": "Masculino",
    "segmento": "Diseñador",
-   "precio": 218800
+   "precio": 218200
   },
   {
    "marca": "Azzaro",
    "perfume": "The Most Wanted Parfum",
    "genero": "Masculino",
    "segmento": "Diseñador",
-   "precio": 189900
+   "precio": 189400
   },
   {
    "marca": "Bentley",
    "perfume": "For Men Intense 100 ml",
    "genero": "Masculino",
    "segmento": "Diseñador",
-   "precio": 86700
+   "precio": 86500
   },
   {
    "marca": "Billie Eilish",
    "perfume": "Eilish EDP",
    "genero": "Femenino",
    "segmento": "Diseñador",
-   "precio": 117700
+   "precio": 117400
   },
   {
    "marca": "Calvin Klein",
    "perfume": "CK One 200 ml",
    "genero": "Unisex",
    "segmento": "Diseñador",
-   "precio": 82600
+   "precio": 82400
   },
   {
    "marca": "Carolina Herrera",
    "perfume": "Chic for Men 60 ml",
    "genero": "Masculino",
    "segmento": "Diseñador",
-   "precio": 92900
+   "precio": 92700
   },
   {
    "marca": "Cartier",
    "perfume": "Pasha Edition Noire Sport",
    "genero": "Masculino",
    "segmento": "Diseñador",
-   "precio": 142500
+   "precio": 142100
   },
   {
    "marca": "Dior",
    "perfume": "Dior Homme Intense 100 ml",
    "genero": "Masculino",
    "segmento": "Diseñador",
-   "precio": 258000
+   "precio": 257300
   },
   {
    "marca": "Dior",
    "perfume": "Sauvage EDP 200 ml",
    "genero": "Masculino",
    "segmento": "Diseñador",
-   "precio": 384000
+   "precio": 382800
   },
   {
    "marca": "Dolce & Gabbana",
    "perfume": "Light Blue Capri in Love",
    "genero": "Femenino",
    "segmento": "Diseñador",
-   "precio": 179600
+   "precio": 179100
   },
   {
    "marca": "Dolce & Gabbana",
    "perfume": "Light Blue Pour Femme 200 ml",
    "genero": "Femenino",
    "segmento": "Diseñador",
-   "precio": 196100
+   "precio": 195600
   },
   {
    "marca": "Dolce & Gabbana",
    "perfume": "The One EDP",
    "genero": "Femenino",
    "segmento": "Diseñador",
-   "precio": 152800
+   "precio": 152300
   },
   {
    "marca": "Guerlain",
    "perfume": "L'Homme Idéal EDT",
    "genero": "Masculino",
    "segmento": "Diseñador",
-   "precio": 134200
+   "precio": 133800
   },
   {
    "marca": "Hermès",
    "perfume": "Terre d'Hermès Eau Givrée",
    "genero": "Masculino",
    "segmento": "Diseñador",
-   "precio": 175500
+   "precio": 175000
   },
   {
    "marca": "Issey Miyake",
    "perfume": "L'Eau d'Issey Pour Homme",
    "genero": "Masculino",
    "segmento": "Diseñador",
-   "precio": 119800
+   "precio": 119400
   },
   {
    "marca": "Jean Paul Gaultier",
    "perfume": "Le Beau Le Parfum 125 ml",
    "genero": "Masculino",
    "segmento": "Diseñador",
-   "precio": 231200
+   "precio": 230500
   },
   {
    "marca": "Jean Paul Gaultier",
    "perfume": "Le Male Elixir 125 ml",
    "genero": "Masculino",
    "segmento": "Diseñador",
-   "precio": 247700
+   "precio": 247000
   },
   {
    "marca": "Jean Paul Gaultier",
    "perfume": "Le Male Le Parfum 125 ml",
    "genero": "Masculino",
    "segmento": "Diseñador",
-   "precio": 206400
+   "precio": 205800
   },
   {
    "marca": "Jean Paul Gaultier",
    "perfume": "Scandal Le Parfum 100 ml",
    "genero": "Masculino",
    "segmento": "Diseñador",
-   "precio": 214700
+   "precio": 214100
   },
   {
    "marca": "Jean Paul Gaultier",
    "perfume": "Scandal Le Parfum Fem",
    "genero": "Femenino",
    "segmento": "Diseñador",
-   "precio": 206400
+   "precio": 205800
   },
   {
    "marca": "Lancôme",
    "perfume": "La Vie Est Belle EDP 100 ml",
    "genero": "Femenino",
    "segmento": "Diseñador",
-   "precio": 227100
+   "precio": 226400
   },
   {
    "marca": "Maison Margiela",
    "perfume": "Replica By the Fireplace",
    "genero": "Unisex",
    "segmento": "Diseñador",
-   "precio": 258000
+   "precio": 257300
   },
   {
    "marca": "Prada",
    "perfume": "L'Homme Intense 100 ml",
    "genero": "Masculino",
    "segmento": "Diseñador",
-   "precio": 216800
+   "precio": 216100
   },
   {
    "marca": "Rabanne",
    "perfume": "1 Million Black",
    "genero": "Masculino",
    "segmento": "Diseñador",
-   "precio": 216800
+   "precio": 216100
   },
   {
    "marca": "Sabrina Carpenter",
    "perfume": "Sweet Tooth (rosa)",
    "genero": "Femenino",
    "segmento": "Diseñador",
-   "precio": 74400
+   "precio": 74100
   },
   {
    "marca": "Sabrina Carpenter",
    "perfume": "Sweet Tooth Caramel Dream",
    "genero": "Femenino",
    "segmento": "Diseñador",
-   "precio": 74400
+   "precio": 74100
   },
   {
    "marca": "Sabrina Carpenter",
    "perfume": "Sweet Tooth Cherry Baby",
    "genero": "Femenino",
    "segmento": "Diseñador",
-   "precio": 74400
+   "precio": 74100
   },
   {
    "marca": "Sabrina Carpenter",
    "perfume": "Sweet Tooth Me Espresso",
    "genero": "Femenino",
    "segmento": "Diseñador",
-   "precio": 74400
+   "precio": 74100
   },
   {
    "marca": "Tom Ford",
    "perfume": "Costa Azurra Parfum",
    "genero": "Unisex",
    "segmento": "Diseñador",
-   "precio": 526400
+   "precio": 524800
   },
   {
    "marca": "Valentino",
    "perfume": "Uomo Born in Roma Intense",
    "genero": "Masculino",
    "segmento": "Diseñador",
-   "precio": 289000
+   "precio": 288200
   },
   {
    "marca": "Versace",
    "perfume": "Dylan Blue 100 ml",
    "genero": "Masculino",
    "segmento": "Diseñador",
-   "precio": 175500
+   "precio": 175000
   },
   {
    "marca": "Versace",
    "perfume": "Eros EDT 200 ml",
    "genero": "Masculino",
    "segmento": "Diseñador",
-   "precio": 189900
+   "precio": 189400
   },
   {
    "marca": "Versace",
    "perfume": "Eros Energy 200 ml",
    "genero": "Masculino",
    "segmento": "Diseñador",
-   "precio": 183700
+   "precio": 183200
   },
   {
    "marca": "Versace",
    "perfume": "Eros Flame 100 ml",
    "genero": "Masculino",
    "segmento": "Diseñador",
-   "precio": 181700
+   "precio": 181200
   },
   {
    "marca": "Viktor & Rolf",
    "perfume": "Spicebomb",
    "genero": "Masculino",
    "segmento": "Diseñador",
-   "precio": 165200
+   "precio": 164700
   },
   {
    "marca": "Viktor & Rolf",
    "perfume": "Spicebomb Extreme Kit",
    "genero": "Masculino",
    "segmento": "Diseñador",
-   "precio": 196100
+   "precio": 195600
   },
   {
    "marca": "Viktor & Rolf",
    "perfume": "Spicebomb Night Vision",
    "genero": "Masculino",
    "segmento": "Diseñador",
-   "precio": 175500
+   "precio": 175000
   },
   {
    "marca": "Yves Saint Laurent",
    "perfume": "Libre EDP 100 ml",
    "genero": "Femenino",
    "segmento": "Diseñador",
-   "precio": 272500
+   "precio": 271700
   },
   {
    "marca": "Yves Saint Laurent",
    "perfume": "MYSLF Le Parfum",
    "genero": "Masculino",
    "segmento": "Diseñador",
-   "precio": 320000
+   "precio": 319000
   },
   {
    "marca": "Yves Saint Laurent",
    "perfume": "Y EDP 100 ml",
    "genero": "Masculino",
    "segmento": "Diseñador",
-   "precio": 266300
+   "precio": 265500
   },
   {
    "marca": "Casamorati",
    "perfume": "Quattro Pizzi",
    "genero": "Unisex",
    "segmento": "Nicho",
-   "precio": 412800
+   "precio": 411600
   },
   {
    "marca": "Cave",
    "perfume": "Bloome",
    "genero": "Unisex",
    "segmento": "Nicho",
-   "precio": 392200
+   "precio": 391100
   },
   {
    "marca": "Creed",
    "perfume": "Aventus",
    "genero": "Masculino",
    "segmento": "Nicho",
-   "precio": 701800
+   "precio": 699800
   },
   {
    "marca": "Creed",
    "perfume": "Green Irish Tweed",
    "genero": "Masculino",
    "segmento": "Nicho",
-   "precio": 578000
+   "precio": 576300
   },
   {
    "marca": "Gisada",
    "perfume": "Ambassador Gold Masc",
    "genero": "Masculino",
    "segmento": "Nicho",
-   "precio": 216800
+   "precio": 216100
   },
   {
    "marca": "Kajal",
    "perfume": "Dahab",
    "genero": "Unisex",
    "segmento": "Nicho",
-   "precio": 402500
+   "precio": 401400
   },
   {
    "marca": "Kajal",
    "perfume": "Lamar",
    "genero": "Unisex",
    "segmento": "Nicho",
-   "precio": 371600
+   "precio": 370500
   },
   {
    "marca": "Lorenzo Pazzaglia",
    "perfume": "Summer Hummer",
    "genero": "Unisex",
    "segmento": "Nicho",
-   "precio": 381900
+   "precio": 380800
   },
   {
    "marca": "Lorenzo Pazzaglia",
    "perfume": "Van Py Rhum",
    "genero": "Unisex",
    "segmento": "Nicho",
-   "precio": 408700
+   "precio": 407500
   },
   {
    "marca": "Mancera",
    "perfume": "French Riviera",
    "genero": "Unisex",
    "segmento": "Nicho",
-   "precio": 237400
+   "precio": 236700
   },
   {
    "marca": "Mancera",
    "perfume": "Instant Crush",
    "genero": "Unisex",
    "segmento": "Nicho",
-   "precio": 247700
+   "precio": 247000
   },
   {
    "marca": "Mancera",
    "perfume": "Red Tobacco",
    "genero": "Unisex",
    "segmento": "Nicho",
-   "precio": 237400
+   "precio": 236700
   },
   {
    "marca": "Mancera",
    "perfume": "Roses Vanilla",
    "genero": "Unisex",
    "segmento": "Nicho",
-   "precio": 247700
+   "precio": 247000
   },
   {
    "marca": "Mancera",
    "perfume": "Xplicit Vanilla",
    "genero": "Unisex",
    "segmento": "Nicho",
-   "precio": 247700
+   "precio": 247000
   },
   {
    "marca": "Mizensir",
    "perfume": "Tender Oud",
    "genero": "Unisex",
    "segmento": "Nicho",
-   "precio": 346800
+   "precio": 345800
   },
   {
    "marca": "Montale",
    "perfume": "Arabians Tonka",
    "genero": "Unisex",
    "segmento": "Nicho",
-   "precio": 278700
+   "precio": 277900
   },
   {
    "marca": "Montale",
    "perfume": "Infinity",
    "genero": "Unisex",
    "segmento": "Nicho",
-   "precio": 245700
+   "precio": 245000
   },
   {
    "marca": "Montale",
    "perfume": "Intense Cafe",
    "genero": "Unisex",
    "segmento": "Nicho",
-   "precio": 206400
+   "precio": 205800
   },
   {
    "marca": "Montale",
    "perfume": "Sensual Instinct",
    "genero": "Unisex",
    "segmento": "Nicho",
-   "precio": 216800
+   "precio": 216100
   },
   {
    "marca": "Montale",
    "perfume": "Starry Nights",
    "genero": "Unisex",
    "segmento": "Nicho",
-   "precio": 235300
+   "precio": 234700
   },
   {
    "marca": "Montale",
    "perfume": "Wood On Fire",
    "genero": "Unisex",
    "segmento": "Nicho",
-   "precio": 206400
+   "precio": 205800
   },
   {
    "marca": "Nishane",
    "perfume": "Ani 100 ml",
    "genero": "Unisex",
    "segmento": "Nicho",
-   "precio": 454100
+   "precio": 452800
   },
   {
    "marca": "Nishane",
    "perfume": "Fan Your Flames",
    "genero": "Unisex",
    "segmento": "Nicho",
-   "precio": 408700
+   "precio": 407500
   },
   {
    "marca": "Nishane",
    "perfume": "Safran Colognise",
    "genero": "Unisex",
    "segmento": "Nicho",
-   "precio": 289000
+   "precio": 288200
   },
   {
    "marca": "Salum",
    "perfume": "Delicious Bay",
    "genero": "Unisex",
    "segmento": "Nicho",
-   "precio": 216800
+   "precio": 216100
   },
   {
    "marca": "Salum",
    "perfume": "Tropylang",
    "genero": "Unisex",
    "segmento": "Nicho",
-   "precio": 227100
+   "precio": 226400
   },
   {
    "marca": "Scentologia",
    "perfume": "Inmortal Potion",
    "genero": "Unisex",
    "segmento": "Nicho",
-   "precio": 299300
+   "precio": 298500
   },
   {
    "marca": "Scentologia",
    "perfume": "Lac Ton Ic",
    "genero": "Unisex",
    "segmento": "Nicho",
-   "precio": 299300
+   "precio": 298500
   },
   {
    "marca": "Scentologia",
    "perfume": "Obsidian",
    "genero": "Unisex",
    "segmento": "Nicho",
-   "precio": 299300
+   "precio": 298500
   },
   {
    "marca": "Sospiro",
    "perfume": "Afgano Puro",
    "genero": "Unisex",
    "segmento": "Nicho",
-   "precio": 402500
+   "precio": 401400
   },
   {
    "marca": "Sospiro",
    "perfume": "Deep Ocean Amber",
    "genero": "Unisex",
    "segmento": "Nicho",
-   "precio": 402500
+   "precio": 401400
   },
   {
    "marca": "Sospiro",
    "perfume": "Il Padrino",
    "genero": "Unisex",
    "segmento": "Nicho",
-   "precio": 402500
+   "precio": 401400
   },
   {
    "marca": "Tiziana Terenzi",
    "perfume": "Kirke",
    "genero": "Unisex",
    "segmento": "Nicho",
-   "precio": 392200
+   "precio": 391100
   },
   {
    "marca": "Uniquee Luxury",
    "perfume": "Kutay",
    "genero": "Unisex",
    "segmento": "Nicho",
-   "precio": 474800
+   "precio": 473400
   },
   {
    "marca": "Xerjoff",
    "perfume": "Accento",
    "genero": "Unisex",
    "segmento": "Nicho",
-   "precio": 402500
+   "precio": 401400
   },
   {
    "marca": "Xerjoff",
    "perfume": "Alexandria II",
    "genero": "Unisex",
    "segmento": "Nicho",
-   "precio": 608900
+   "precio": 607200
   },
   {
    "marca": "Xerjoff",
    "perfume": "Coro",
    "genero": "Unisex",
    "segmento": "Nicho",
-   "precio": 402500
+   "precio": 401400
   },
   {
    "marca": "Xerjoff",
    "perfume": "Cruz Del Sur II",
    "genero": "Unisex",
    "segmento": "Nicho",
-   "precio": 369500
+   "precio": 368400
   },
   {
    "marca": "Xerjoff",
    "perfume": "Erba Gold",
    "genero": "Unisex",
    "segmento": "Nicho",
-   "precio": 381900
+   "precio": 380800
   },
   {
    "marca": "Xerjoff",
    "perfume": "Erba Pura",
    "genero": "Unisex",
    "segmento": "Nicho",
-   "precio": 371600
+   "precio": 370500
   },
   {
    "marca": "Xerjoff",
    "perfume": "K Bridge Club",
    "genero": "Unisex",
    "segmento": "Nicho",
-   "precio": 381900
+   "precio": 380800
   },
   {
    "marca": "Xerjoff",
    "perfume": "Naxos",
    "genero": "Unisex",
    "segmento": "Nicho",
-   "precio": 392200
+   "precio": 391100
   },
   {
    "marca": "Xerjoff",
    "perfume": "Tony Iommi Monkey Special",
    "genero": "Unisex",
    "segmento": "Nicho",
-   "precio": 516000
+   "precio": 514500
   },
   {
    "marca": "Xerjoff",
    "perfume": "Torino 21",
    "genero": "Unisex",
    "segmento": "Nicho",
-   "precio": 433500
+   "precio": 432200
   }
  ]
 }
