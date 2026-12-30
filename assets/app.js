@@ -381,7 +381,7 @@ function pintarFicha(d) {
   $("compartir").onclick = () => compartir(d);
   if (!$("ficha").open) $("ficha").showModal();
   nombre.focus({ preventScroll: true });
-  document.title = `${d.perfume}, ${d.marca} | VAHO`;
+  document.title = `Decant ${d.perfume} de ${d.marca} | VAHO`;
 }
 
 // La dirección cambia al abrir una ficha, así el link se puede copiar y el botón Atrás la cierra.

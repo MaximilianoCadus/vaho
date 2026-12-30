@@ -27,10 +27,49 @@ def frasco(d):
     return hd if hd.exists() else RAIZ / d["foto"]
 
 
+def descripcion(d):
+    return (f"Decant de {d['perfume']} de {d['marca']} en 5 y 10 ml. Notas: {d['notas'].lower()}. "
+            "Perfume original, desde Rosario a todo el país.")
+
+
+def foto_hd(d):
+    return frasco(d).relative_to(RAIZ).as_posix()
+
+
+def producto(d, url):
+    datos = {
+        "@context": "https://schema.org",
+        "@type": "Product",
+        "name": f"Decant {d['perfume']} de {d['marca']}",
+        "description": descripcion(d),
+        "url": url,
+        "brand": {"@type": "Brand", "name": d["marca"]},
+    }
+    if d["foto"]:
+        datos["image"] = [f"{SITIO}/{foto_hd(d)}", f"{SITIO}/assets/compartir/{d['slug']}.jpg"]
+    precios = [p for p in (d["p5"], d["p10"]) if p]
+    if precios:
+        datos["offers"] = {
+            "@type": "AggregateOffer",
+            "priceCurrency": "ARS",
+            "lowPrice": min(precios),
+            "highPrice": max(precios),
+            "offerCount": len(precios),
+            "availability": f"https://schema.org/{'InStock' if d['stock'] else 'OutOfStock'}",
+        }
+    return json.dumps(datos, ensure_ascii=False).replace("</", "<\\/")
+
+
+def cuerpo(d):
+    foto = f'<div class="foto-ficha"><img src="/{foto_hd(d)}" alt="{e("Frasco de " + d["marca"] + " " + d["perfume"])}"></div>' if d["foto"] else ""
+    return (f'{foto}<p class="marca-p">{e(d["marca"])}</p><h2 id="ficha-nombre">{e(d["perfume"])}</h2>'
+            f'<p>{e(descripcion(d))}</p>')
+
+
 def pagina(base, d):
     url = f"{SITIO}/decants/{d['slug']}/"
-    titulo = e(f"{d['perfume']}, {d['marca']} | VAHO")
-    texto = e(f"{d['notas']}. Decants de 5 y 10 ml en Rosario.")
+    titulo = e(f"Decant {d['perfume']} de {d['marca']} | VAHO")
+    texto = e(descripcion(d))
     imagen = f"{SITIO}/assets/compartir/{d['slug']}.jpg" if d["foto"] else f"{SITIO}/assets/compartir.jpg"
     cambios = [
         (r"<title>.*?</title>", f"<title>{titulo}</title>"),
@@ -44,6 +83,14 @@ def pagina(base, d):
     ]
     for patron, nuevo in cambios:
         base, n = re.subn(patron, nuevo, base, count=1)
+        if not n:
+            raise SystemExit(f"index.html cambió y no se encontró: {patron}")
+    # Datos para Google y contenido propio de la página; app.js lo reemplaza por la ficha completa al cargar.
+    for patron, nuevo in [
+        (r'(<script type="application/ld\+json">).*?(</script>)', producto(d, url)),
+        (r'(<div class="cuerpo" id="ficha-cuerpo">)(</div>)', cuerpo(d)),
+    ]:
+        base, n = re.subn(patron, lambda m: m[1] + nuevo + m[2], base, count=1, flags=re.S)
         if not n:
             raise SystemExit(f"index.html cambió y no se encontró: {patron}")
     return base
