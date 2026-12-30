@@ -103,7 +103,7 @@
       "tipo": "historia",
       "fecha": "2026-12-30",
       "hora": "13:00",
-      "estado": "aprobado",
+      "estado": "publicado",
       "placas": [
         {
           "plantilla": "historia_pregunta",
@@ -123,7 +123,9 @@
           ],
           "pie": ""
         }
-      ]
+      ],
+      "ig_id": "18127603456941283",
+      "publicado_en": "2026-12-30T13:00-03:00"
     },
     {
       "id": "h4",
