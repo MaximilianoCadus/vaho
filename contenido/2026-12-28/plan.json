@@ -142,7 +142,7 @@
       "tipo": "historia",
       "fecha": "2026-12-31",
       "hora": "13:00",
-      "estado": "aprobado",
+      "estado": "publicado",
       "placas": [
         {
           "plantilla": "historia_foto",
@@ -152,7 +152,9 @@
           "titulo": "Gracias por este año",
           "texto": "Nos vemos en 2027 con más aromas para descubrir."
         }
-      ]
+      ],
+      "ig_id": "18619394077064753",
+      "publicado_en": "2026-12-31T13:00-03:00"
     },
     {
       "id": "p2",
