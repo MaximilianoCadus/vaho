@@ -58,8 +58,8 @@
       "ig_id": "18085409555752784",
       "publicado_en": "2026-12-29T20:00-03:00",
       "metricas": {
-        "views": 192,
-        "reach": 66,
+        "views": 196,
+        "reach": 68,
         "saved": 0,
         "shares": 1,
         "likes": 12,
@@ -68,7 +68,7 @@
         "follows": 0,
         "profile_visits": 3
       },
-      "metricas_en": "2027-01-01T14:00-03:00"
+      "metricas_en": "2027-01-01T20:00-03:00"
     },
     {
       "id": "h2",
@@ -171,7 +171,7 @@
       "tipo": "post",
       "fecha": "2027-01-01",
       "hora": "20:00",
-      "estado": "aprobado",
+      "estado": "publicado",
       "caption": "CÍTRICO. MARINO. DULCE.\n\nAtlantis Extrait de French Avenue: fresco para el calor, pero con un fondo dulce que lo hace durar más de lo que esperás.\n\nIdeal para el día a día del verano.\n\nCatálogo completo en el link de la bio.\n\n#perfumesrosario #decantsrosario #frenchavenue #atlantis #perfumesdeverano #vaho",
       "placas": [
         {
@@ -184,7 +184,21 @@
           "pie": "Tu firma invisible.",
           "pie_der": ""
         }
-      ]
+      ],
+      "ig_id": "18476183014184304",
+      "publicado_en": "2027-01-01T20:00-03:00",
+      "metricas": {
+        "views": 0,
+        "reach": 0,
+        "saved": 0,
+        "shares": 0,
+        "likes": 0,
+        "comments": 0,
+        "total_interactions": 0,
+        "follows": 0,
+        "profile_visits": 0
+      },
+      "metricas_en": "2027-01-01T20:00-03:00"
     },
     {
       "id": "h5",
