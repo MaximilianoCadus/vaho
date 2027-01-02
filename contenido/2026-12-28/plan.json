@@ -68,7 +68,7 @@
         "follows": 0,
         "profile_visits": 3
       },
-      "metricas_en": "2027-01-02T02:00-03:00"
+      "metricas_en": "2027-01-02T08:00-03:00"
     },
     {
       "id": "h2",
@@ -188,17 +188,17 @@
       "ig_id": "18476183014184304",
       "publicado_en": "2027-01-01T20:00-03:00",
       "metricas": {
-        "views": 146,
-        "reach": 60,
+        "views": 148,
+        "reach": 63,
         "saved": 0,
         "shares": 0,
-        "likes": 7,
+        "likes": 8,
         "comments": 0,
-        "total_interactions": 7,
+        "total_interactions": 8,
         "follows": 0,
         "profile_visits": 5
       },
-      "metricas_en": "2027-01-02T02:00-03:00"
+      "metricas_en": "2027-01-02T08:00-03:00"
     },
     {
       "id": "h5",
