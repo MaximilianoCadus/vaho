@@ -205,7 +205,7 @@
       "tipo": "historia",
       "fecha": "2027-01-01",
       "hora": "21:00",
-      "estado": "aprobado",
+      "estado": "publicado",
       "placas": [
         {
           "plantilla": "historia_producto",
@@ -216,7 +216,9 @@
           "notas": "Cítrico. Amaderado. Limpio.",
           "precio": "5 ml $7.000 · 10 ml $12.500"
         }
-      ]
+      ],
+      "ig_id": "18120818393221430",
+      "publicado_en": "2027-01-01T21:00-03:00"
     },
     {
       "id": "h6",
